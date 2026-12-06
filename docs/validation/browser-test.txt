@@ -1,0 +1,4 @@
+Attempted: python tools/browser-smoke.py, Playwright + /usr/bin/chromium.
+Blocked before assertions at http://localhost:4174/ and http://127.0.0.1:4174/.
+Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR.
+No end-to-end test success claimed. Run the script on a development machine.

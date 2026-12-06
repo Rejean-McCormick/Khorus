@@ -1,0 +1,464 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "praat": "0.4.7",
+    "platform": "Linux",
+    "node": "v22.16.0"
+  },
+  "synthetic": [
+    {
+      "hz": 110,
+      "case": "sine",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.001,
+        "p95_abs_cents": 0.002,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.062,
+        "p95_abs_cents": 0.067,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 96.66,
+      "praat_compute_ms": 6.0
+    },
+    {
+      "hz": 110,
+      "case": "harmonics",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.0,
+        "p95_abs_cents": 0.001,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.075,
+        "p95_abs_cents": 0.107,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 100.81,
+      "praat_compute_ms": 2.35
+    },
+    {
+      "hz": 110,
+      "case": "dominant_second",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 1200.038,
+        "p95_abs_cents": 1201.584,
+        "within_50c_all_frames": 0.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.01,
+        "p95_abs_cents": 0.023,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 93.86,
+      "praat_compute_ms": 2.67
+    },
+    {
+      "hz": 110,
+      "case": "noise_10db",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 5.784,
+        "p95_abs_cents": 14.117,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 5.148,
+        "p95_abs_cents": 14.184,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 100.12,
+      "praat_compute_ms": 6.5
+    },
+    {
+      "hz": 110,
+      "case": "vibrato",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 5.675,
+        "p95_abs_cents": 7.89,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 2.084,
+        "p95_abs_cents": 3.027,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 106.12,
+      "praat_compute_ms": 2.72
+    },
+    {
+      "hz": 220,
+      "case": "sine",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.0,
+        "p95_abs_cents": 0.001,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.003,
+        "p95_abs_cents": 0.004,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 99.06,
+      "praat_compute_ms": 1.93
+    },
+    {
+      "hz": 220,
+      "case": "harmonics",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.001,
+        "p95_abs_cents": 0.002,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.001,
+        "p95_abs_cents": 0.004,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 114.92,
+      "praat_compute_ms": 5.63
+    },
+    {
+      "hz": 220,
+      "case": "dominant_second",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 1200.048,
+        "p95_abs_cents": 1201.32,
+        "within_50c_all_frames": 0.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.001,
+        "p95_abs_cents": 0.001,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 97.14,
+      "praat_compute_ms": 3.32
+    },
+    {
+      "hz": 220,
+      "case": "noise_10db",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 5.538,
+        "p95_abs_cents": 15.396,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 6.574,
+        "p95_abs_cents": 20.492,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 96.72,
+      "praat_compute_ms": 8.96
+    },
+    {
+      "hz": 220,
+      "case": "vibrato",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 6.192,
+        "p95_abs_cents": 8.612,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 2.074,
+        "p95_abs_cents": 2.975,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 100.12,
+      "praat_compute_ms": 2.6
+    },
+    {
+      "hz": 440,
+      "case": "sine",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.003,
+        "p95_abs_cents": 0.004,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.005,
+        "p95_abs_cents": 0.005,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 121.64,
+      "praat_compute_ms": 4.36
+    },
+    {
+      "hz": 440,
+      "case": "harmonics",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.003,
+        "p95_abs_cents": 0.005,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.002,
+        "p95_abs_cents": 0.002,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 113.03,
+      "praat_compute_ms": 4.03
+    },
+    {
+      "hz": 440,
+      "case": "dominant_second",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 1200.008,
+        "p95_abs_cents": 1200.144,
+        "within_50c_all_frames": 0.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.002,
+        "p95_abs_cents": 0.002,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 100.63,
+      "praat_compute_ms": 3.56
+    },
+    {
+      "hz": 440,
+      "case": "noise_10db",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 4.32,
+        "p95_abs_cents": 12.85,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 9.291,
+        "p95_abs_cents": 21.139,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 107.84,
+      "praat_compute_ms": 4.76
+    },
+    {
+      "hz": 440,
+      "case": "vibrato",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 6.32,
+        "p95_abs_cents": 9.086,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 2.062,
+        "p95_abs_cents": 2.986,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 96.95,
+      "praat_compute_ms": 3.31
+    },
+    {
+      "hz": 660,
+      "case": "sine",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.003,
+        "p95_abs_cents": 0.005,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.003,
+        "p95_abs_cents": 0.003,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 106.22,
+      "praat_compute_ms": 4.07
+    },
+    {
+      "hz": 660,
+      "case": "harmonics",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.014,
+        "p95_abs_cents": 0.021,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.001,
+        "p95_abs_cents": 0.001,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 105.82,
+      "praat_compute_ms": 4.0
+    },
+    {
+      "hz": 660,
+      "case": "dominant_second",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 0,
+        "median_abs_cents": null,
+        "p95_abs_cents": null,
+        "within_50c_all_frames": 0.0,
+        "within_50c_octave_free_all_frames": 0.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 0.001,
+        "p95_abs_cents": 0.001,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 100.03,
+      "praat_compute_ms": 5.41
+    },
+    {
+      "hz": 660,
+      "case": "noise_10db",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 2.413,
+        "p95_abs_cents": 6.735,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 7.369,
+        "p95_abs_cents": 20.613,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 99.9,
+      "praat_compute_ms": 2.99
+    },
+    {
+      "hz": 660,
+      "case": "vibrato",
+      "pitchy": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 6.338,
+        "p95_abs_cents": 9.26,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "praat": {
+        "frames": 120,
+        "voiced": 120,
+        "median_abs_cents": 2.068,
+        "p95_abs_cents": 2.986,
+        "within_50c_all_frames": 1.0,
+        "within_50c_octave_free_all_frames": 1.0
+      },
+      "pitchy_compute_ms": 98.0,
+      "praat_compute_ms": 2.88
+    },
+    {
+      "case": "silence",
+      "pitchy_voiced": 0,
+      "praat_voiced": 0,
+      "frames": 120
+    },
+    {
+      "case": "white_noise",
+      "pitchy_voiced": 0,
+      "praat_voiced": 0,
+      "frames": 120
+    }
+  ],
+  "warning": "Inter-detector agreement on unannotated voices does not measure true F0 or note accuracy. No musical score computed."
+}

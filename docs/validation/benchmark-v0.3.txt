@@ -1,0 +1,119 @@
+
+> khorus@0.3.0 bench
+> node tools/bench.mjs
+
+{
+  "node": "v22.16.0",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "method": "2s clean sine waves; Node, no I/O or browser latency",
+  "rows": [
+    {
+      "rate": 44100,
+      "hz": 82.4069,
+      "frames": 120,
+      "voiced": 120,
+      "maxErrorCents": 0.0020739679914782982,
+      "computeMs": 92.03947500000001,
+      "realTimeFactor": 0.046019737500000005
+    },
+    {
+      "rate": 44100,
+      "hz": 110,
+      "frames": 120,
+      "voiced": 120,
+      "maxErrorCents": 0.00112610560663029,
+      "computeMs": 80.51164500000002,
+      "realTimeFactor": 0.04025582250000001
+    },
+    {
+      "rate": 44100,
+      "hz": 220,
+      "frames": 120,
+      "voiced": 120,
+      "maxErrorCents": 0.0014213259966311398,
+      "computeMs": 86.167731,
+      "realTimeFactor": 0.0430838655
+    },
+    {
+      "rate": 44100,
+      "hz": 440,
+      "frames": 120,
+      "voiced": 120,
+      "maxErrorCents": 0.0036720935881362493,
+      "computeMs": 75.26516499999997,
+      "realTimeFactor": 0.037632582499999984
+    },
+    {
+      "rate": 44100,
+      "hz": 659.255,
+      "frames": 120,
+      "voiced": 120,
+      "maxErrorCents": 0.0028830873624485776,
+      "computeMs": 72.984937,
+      "realTimeFactor": 0.0364924685
+    },
+    {
+      "rate": 44100,
+      "hz": 880,
+      "frames": 120,
+      "voiced": 120,
+      "maxErrorCents": 0.005563242628170428,
+      "computeMs": 74.33303800000004,
+      "realTimeFactor": 0.03716651900000002
+    },
+    {
+      "rate": 48000,
+      "hz": 82.4069,
+      "frames": 120,
+      "voiced": 120,
+      "maxErrorCents": 0.00345714246350326,
+      "computeMs": 75.86829599999999,
+      "realTimeFactor": 0.037934147999999994
+    },
+    {
+      "rate": 48000,
+      "hz": 110,
+      "frames": 120,
+      "voiced": 120,
+      "maxErrorCents": 0.0014353140233680506,
+      "computeMs": 73.76047300000005,
+      "realTimeFactor": 0.036880236500000024
+    },
+    {
+      "rate": 48000,
+      "hz": 220,
+      "frames": 120,
+      "voiced": 120,
+      "maxErrorCents": 0.0007950571806247808,
+      "computeMs": 85.37396799999999,
+      "realTimeFactor": 0.042686984
+    },
+    {
+      "rate": 48000,
+      "hz": 440,
+      "frames": 120,
+      "voiced": 120,
+      "maxErrorCents": 0.004146502109136918,
+      "computeMs": 76.92092100000002,
+      "realTimeFactor": 0.03846046050000001
+    },
+    {
+      "rate": 48000,
+      "hz": 659.255,
+      "frames": 120,
+      "voiced": 120,
+      "maxErrorCents": 0.0026773024139004065,
+      "computeMs": 74.56827499999997,
+      "realTimeFactor": 0.03728413749999999
+    },
+    {
+      "rate": 48000,
+      "hz": 880,
+      "frames": 120,
+      "voiced": 120,
+      "maxErrorCents": 0.005428021091802293,
+      "computeMs": 75.121443,
+      "realTimeFactor": 0.0375607215
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+96 unique HTML IDs; 87 literal app ID references all exist. 35 precache paths exist. Static checks only.

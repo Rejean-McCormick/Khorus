@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.mp3
+*.wav
+*.khorus
+singcoach-references/
+private/
+
+khorus-replay*.json
+local-bench*.json
+smoke-*.png

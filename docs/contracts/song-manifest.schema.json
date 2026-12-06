@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Khorus song manifest v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "songId", "title", "validation", "assets"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "songId": {"type": "string", "minLength": 1, "maxLength": 128},
+    "title": {"type": "string", "minLength": 1, "maxLength": 512},
+    "validation": {"enum": ["draft", "approved"]},
+    "artist": {"type": "string", "maxLength": 512},
+    "source": {"type": "string", "maxLength": 2048},
+    "assets": {
+      "type": "object",
+      "required": ["melody.json"],
+      "additionalProperties": false,
+      "properties": {
+        "melody.json": {"$ref": "#/$defs/asset"},
+        "score.musicxml": {"$ref": "#/$defs/asset"},
+        "lyrics.json": {"$ref": "#/$defs/asset"},
+        "reference.ogg": {"$ref": "#/$defs/asset"},
+        "accompaniment.ogg": {"$ref": "#/$defs/asset"},
+        "cover.webp": {"$ref": "#/$defs/asset"}
+      }
+    }
+  },
+  "$defs": {
+    "asset": {
+      "type": "object", "additionalProperties": false,
+      "required": ["sha256", "bytes", "mime", "rights"],
+      "properties": {
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "bytes": {"type": "integer", "minimum": 0, "maximum": 262144000},
+        "mime": {"type": "string", "minLength": 1, "maxLength": 128},
+        "rights": {"enum": ["unknown", "private-use", "public-domain", "licensed", "original"]},
+        "license": {"type": "string", "maxLength": 2048},
+        "attribution": {"type": "string", "maxLength": 4096}
+      }
+    }
+  }
+}

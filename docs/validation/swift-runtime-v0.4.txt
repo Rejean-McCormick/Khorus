@@ -1,0 +1,4 @@
+ONNX Runtime absent dans dist/. Exécuter setup:swift puis build.
+Exit=1
+
+Installation runtime : npm view onnxruntime-web@1.22.0 version --fetch-retries=0 --fetch-timeout=3500 : EAI_AGAIN (registry.npmjs.org).

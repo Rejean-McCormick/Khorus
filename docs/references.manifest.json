@@ -1,0 +1,140 @@
+[
+  {
+    "Name": "OpenVox",
+    "URL": "https://github.com/vadymyem/OpenVox.git",
+    "Commit": "ce7f85eb8279d910ee01cd16aa97707bb2bccaf0",
+    "Branch": "main"
+  },
+  {
+    "Name": "NoteLite",
+    "URL": "https://github.com/Lucas0623z/NoteLite.git",
+    "Commit": "286515213063f5580bd99143544b4176e6621983",
+    "Branch": "main"
+  },
+  {
+    "Name": "UltraStarDeluxe",
+    "URL": "https://github.com/UltraStar-Deluxe/USDX.git",
+    "Commit": "1592d0c8075aa86b83f50f101cf7020dbbeb1319",
+    "Branch": "master"
+  },
+  {
+    "Name": "Vocaluxe",
+    "URL": "https://github.com/Vocaluxe/Vocaluxe.git",
+    "Commit": "eeb19bf744491b7dc3237778aa676fa266545ff3",
+    "Branch": "develop"
+  },
+  {
+    "Name": "UltraSongs",
+    "URL": "https://github.com/pablopramparo/ultrasongs.git",
+    "Commit": "692a1297e2b05e849ccbeba74d1055019e2dcc47",
+    "Branch": "master"
+  },
+  {
+    "Name": "UltraStarScore",
+    "URL": "https://github.com/MrDix/ultrastar-score.git",
+    "Commit": "1655815091137248161333c2b8cc71c9d521c93e",
+    "Branch": "main"
+  },
+  {
+    "Name": "SwiftF0",
+    "URL": "https://github.com/lars76/swift-f0.git",
+    "Commit": "d1ba77fe5331310b778ebe126b6cb3656d41d24f",
+    "Branch": "main"
+  },
+  {
+    "Name": "Pitchy",
+    "URL": "https://github.com/ianprime0509/pitchy.git",
+    "Commit": "d41851e038d05be4352245a4de414997b507cc53",
+    "Branch": "main"
+  },
+  {
+    "Name": "TorchCREPE",
+    "URL": "https://github.com/maxrmorrison/torchcrepe.git",
+    "Commit": "19e2ec3d494c0797a5ff2a11408ec5838fba6681",
+    "Branch": "master"
+  },
+  {
+    "Name": "CREPE",
+    "URL": "https://github.com/marl/crepe.git",
+    "Commit": "c9b71ce61491454125a0693f584f7244f29d9884",
+    "Branch": "master"
+  },
+  {
+    "Name": "Librosa",
+    "URL": "https://github.com/librosa/librosa.git",
+    "Commit": "68fab985170d68b6b82df8ad64c7c4c80efcb32b",
+    "Branch": "main"
+  },
+  {
+    "Name": "BasicPitch",
+    "URL": "https://github.com/spotify/basic-pitch.git",
+    "Commit": "fa5997af0a8210982619003269994a1be25eddf3",
+    "Branch": "main"
+  },
+  {
+    "Name": "Demucs",
+    "URL": "https://github.com/facebookresearch/demucs.git",
+    "Commit": "e976d93ecc3865e5757426930257e200846a520a",
+    "Branch": "main"
+  },
+  {
+    "Name": "Audiveris",
+    "URL": "https://github.com/Audiveris/audiveris.git",
+    "Commit": "026b901a366207b258e21aac55496001c65c6464",
+    "Branch": "master"
+  },
+  {
+    "Name": "OSMD",
+    "URL": "https://github.com/opensheetmusicdisplay/opensheetmusicdisplay.git",
+    "Commit": "3bfed9f002360c06ee036272fb412d4e2d2edb83",
+    "Branch": "develop"
+  },
+  {
+    "Name": "Music21",
+    "URL": "https://github.com/cuthbertLab/music21.git",
+    "Commit": "40e95ae567fe8b8e35317447dc74d5cdbb2fb83d",
+    "Branch": "master"
+  },
+  {
+    "Name": "AlphaTab",
+    "URL": "https://github.com/CoderLine/alphaTab.git",
+    "Commit": "e90e91ba7b26fa112b8f27c655eb6fae9a636a84",
+    "Branch": "develop"
+  },
+  {
+    "Name": "VexFlow",
+    "URL": "https://github.com/0xfe/vexflow.git",
+    "Commit": "a0c4d47a6baa0e0b85a6b56876bd1ba057b6bc31",
+    "Branch": "master"
+  },
+  {
+    "Name": "ABCJS",
+    "URL": "https://github.com/paulrosen/abcjs.git",
+    "Commit": "dfdc22340217bac4504e6f00dd9e0c1635727a4b",
+    "Branch": "main"
+  },
+  {
+    "Name": "ToneJS",
+    "URL": "https://github.com/Tonejs/Tone.js.git",
+    "Commit": "8a5f0c8db4a3c3bda1f6f5a483dbbb450d51c126",
+    "Branch": "dev"
+  },
+  {
+    "Name": "ToneMidi",
+    "URL": "https://github.com/Tonejs/Midi.git",
+    "Commit": "1d3a1f539a2de55a448687285a393bc3aff7da1a",
+    "Branch": "master"
+  },
+  {
+    "Name": "FastDTW",
+    "URL": "https://github.com/slaypni/fastdtw.git",
+    "Commit": "ea13ae2e6761f056623ff1d3ac6c71fcf4f94497",
+    "Branch": "master"
+  },
+  {
+    "Name": "Synctoolbox",
+    "URL": "https://github.com/meinardmueller/synctoolbox.git",
+    "Commit": "49b1f128c719883e0b007f5948efde985445199f",
+    "Branch": "master"
+  }
+]

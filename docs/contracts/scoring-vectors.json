@@ -1,0 +1,289 @@
+{
+  "version": 1,
+  "numericToleranceCents": 1e-06,
+  "pitchVectors": [
+    {
+      "id": "cents_-1200_free",
+      "sungHz": 220.0,
+      "targetHz": 440,
+      "octaveFree": true,
+      "expectedErrorCents": 0,
+      "acceptedAt50": true
+    },
+    {
+      "id": "cents_-1200_strict",
+      "sungHz": 220.0,
+      "targetHz": 440,
+      "octaveFree": false,
+      "expectedErrorCents": -1200,
+      "acceptedAt50": false
+    },
+    {
+      "id": "cents_-600_free",
+      "sungHz": 311.1269837220809,
+      "targetHz": 440,
+      "octaveFree": true,
+      "expectedErrorCents": -600,
+      "acceptedAt50": false
+    },
+    {
+      "id": "cents_-600_strict",
+      "sungHz": 311.1269837220809,
+      "targetHz": 440,
+      "octaveFree": false,
+      "expectedErrorCents": -600,
+      "acceptedAt50": false
+    },
+    {
+      "id": "cents_-200_free",
+      "sungHz": 391.99543598174927,
+      "targetHz": 440,
+      "octaveFree": true,
+      "expectedErrorCents": -200,
+      "acceptedAt50": false
+    },
+    {
+      "id": "cents_-200_strict",
+      "sungHz": 391.99543598174927,
+      "targetHz": 440,
+      "octaveFree": false,
+      "expectedErrorCents": -200,
+      "acceptedAt50": false
+    },
+    {
+      "id": "cents_-100_free",
+      "sungHz": 415.3046975799451,
+      "targetHz": 440,
+      "octaveFree": true,
+      "expectedErrorCents": -100,
+      "acceptedAt50": false
+    },
+    {
+      "id": "cents_-100_strict",
+      "sungHz": 415.3046975799451,
+      "targetHz": 440,
+      "octaveFree": false,
+      "expectedErrorCents": -100,
+      "acceptedAt50": false
+    },
+    {
+      "id": "cents_-50_free",
+      "sungHz": 427.4740541075866,
+      "targetHz": 440,
+      "octaveFree": true,
+      "expectedErrorCents": -50,
+      "acceptedAt50": true
+    },
+    {
+      "id": "cents_-50_strict",
+      "sungHz": 427.4740541075866,
+      "targetHz": 440,
+      "octaveFree": false,
+      "expectedErrorCents": -50,
+      "acceptedAt50": true
+    },
+    {
+      "id": "cents_-25_free",
+      "sungHz": 433.6918074016825,
+      "targetHz": 440,
+      "octaveFree": true,
+      "expectedErrorCents": -25,
+      "acceptedAt50": true
+    },
+    {
+      "id": "cents_-25_strict",
+      "sungHz": 433.6918074016825,
+      "targetHz": 440,
+      "octaveFree": false,
+      "expectedErrorCents": -25,
+      "acceptedAt50": true
+    },
+    {
+      "id": "cents_0_free",
+      "sungHz": 440.0,
+      "targetHz": 440,
+      "octaveFree": true,
+      "expectedErrorCents": 0,
+      "acceptedAt50": true
+    },
+    {
+      "id": "cents_0_strict",
+      "sungHz": 440.0,
+      "targetHz": 440,
+      "octaveFree": false,
+      "expectedErrorCents": 0,
+      "acceptedAt50": true
+    },
+    {
+      "id": "cents_25_free",
+      "sungHz": 446.39994737251044,
+      "targetHz": 440,
+      "octaveFree": true,
+      "expectedErrorCents": 25,
+      "acceptedAt50": true
+    },
+    {
+      "id": "cents_25_strict",
+      "sungHz": 446.39994737251044,
+      "targetHz": 440,
+      "octaveFree": false,
+      "expectedErrorCents": 25,
+      "acceptedAt50": true
+    },
+    {
+      "id": "cents_50_free",
+      "sungHz": 452.8929841231365,
+      "targetHz": 440,
+      "octaveFree": true,
+      "expectedErrorCents": 50,
+      "acceptedAt50": true
+    },
+    {
+      "id": "cents_50_strict",
+      "sungHz": 452.8929841231365,
+      "targetHz": 440,
+      "octaveFree": false,
+      "expectedErrorCents": 50,
+      "acceptedAt50": true
+    },
+    {
+      "id": "cents_100_free",
+      "sungHz": 466.1637615180899,
+      "targetHz": 440,
+      "octaveFree": true,
+      "expectedErrorCents": 100,
+      "acceptedAt50": false
+    },
+    {
+      "id": "cents_100_strict",
+      "sungHz": 466.1637615180899,
+      "targetHz": 440,
+      "octaveFree": false,
+      "expectedErrorCents": 100,
+      "acceptedAt50": false
+    },
+    {
+      "id": "cents_200_free",
+      "sungHz": 493.8833012561241,
+      "targetHz": 440,
+      "octaveFree": true,
+      "expectedErrorCents": 200,
+      "acceptedAt50": false
+    },
+    {
+      "id": "cents_200_strict",
+      "sungHz": 493.8833012561241,
+      "targetHz": 440,
+      "octaveFree": false,
+      "expectedErrorCents": 200,
+      "acceptedAt50": false
+    },
+    {
+      "id": "cents_600_free",
+      "sungHz": 622.2539674441618,
+      "targetHz": 440,
+      "octaveFree": true,
+      "expectedErrorCents": -600,
+      "acceptedAt50": false
+    },
+    {
+      "id": "cents_600_strict",
+      "sungHz": 622.2539674441618,
+      "targetHz": 440,
+      "octaveFree": false,
+      "expectedErrorCents": 600,
+      "acceptedAt50": false
+    },
+    {
+      "id": "cents_1200_free",
+      "sungHz": 880.0,
+      "targetHz": 440,
+      "octaveFree": true,
+      "expectedErrorCents": 0,
+      "acceptedAt50": true
+    },
+    {
+      "id": "cents_1200_strict",
+      "sungHz": 880.0,
+      "targetHz": 440,
+      "octaveFree": false,
+      "expectedErrorCents": 1200,
+      "acceptedAt50": false
+    },
+    {
+      "id": "invalid_0_440",
+      "sungHz": 0,
+      "targetHz": 440,
+      "octaveFree": true,
+      "expectedErrorCents": null,
+      "acceptedAt50": false
+    },
+    {
+      "id": "invalid_440_0",
+      "sungHz": 440,
+      "targetHz": 0,
+      "octaveFree": true,
+      "expectedErrorCents": null,
+      "acceptedAt50": false
+    },
+    {
+      "id": "invalid_-1_440",
+      "sungHz": -1,
+      "targetHz": 440,
+      "octaveFree": true,
+      "expectedErrorCents": null,
+      "acceptedAt50": false
+    }
+  ],
+  "aggregateVectors": [
+    {
+      "id": "fixed_denominator",
+      "statuses": [
+        "very_correct",
+        "very_correct",
+        "very_correct",
+        "close",
+        "close",
+        "imprecise",
+        "imprecise",
+        "wrong",
+        "missed",
+        "uncertain"
+      ],
+      "expectedCount": 10,
+      "acceptedCount": 5,
+      "successRate": 0.5
+    },
+    {
+      "id": "stop",
+      "statuses": [
+        "close",
+        "unattempted",
+        "unattempted",
+        "missed"
+      ],
+      "expectedCount": 4,
+      "acceptedCount": 1,
+      "successRate": 0.25
+    },
+    {
+      "id": "empty",
+      "statuses": [],
+      "expectedCount": 0,
+      "acceptedCount": 0,
+      "successRate": null
+    }
+  ],
+  "defaultConfig": {
+    "schemaVersion": 1,
+    "octaveFree": true,
+    "toleranceCents": 50,
+    "minObservedCoverage": 0.8,
+    "minVoicedCoverage": 0.6,
+    "minInToleranceRatio": 0.7,
+    "minValidFrames": 3,
+    "minValidSec": 0.04,
+    "edgeGuardMaxSec": 0.04,
+    "edgeGuardFraction": 0.15
+  }
+}

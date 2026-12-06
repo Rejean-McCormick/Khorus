@@ -1,0 +1,374 @@
+
+> khorus@0.1.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: 44100 Hz / 82.4069 Hz
+ok 1 - 44100 Hz / 82.4069 Hz
+  ---
+  duration_ms: 48.872255
+  type: 'test'
+  ...
+# Subtest: 44100 Hz / 110 Hz
+ok 2 - 44100 Hz / 110 Hz
+  ---
+  duration_ms: 20.412862
+  type: 'test'
+  ...
+# Subtest: 44100 Hz / 220 Hz
+ok 3 - 44100 Hz / 220 Hz
+  ---
+  duration_ms: 20.078318
+  type: 'test'
+  ...
+# Subtest: 44100 Hz / 440 Hz
+ok 4 - 44100 Hz / 440 Hz
+  ---
+  duration_ms: 14.760587
+  type: 'test'
+  ...
+# Subtest: 44100 Hz / 659.255 Hz
+ok 5 - 44100 Hz / 659.255 Hz
+  ---
+  duration_ms: 16.468182
+  type: 'test'
+  ...
+# Subtest: 44100 Hz / 880 Hz
+ok 6 - 44100 Hz / 880 Hz
+  ---
+  duration_ms: 14.379541
+  type: 'test'
+  ...
+# Subtest: 48000 Hz / 82.4069 Hz
+ok 7 - 48000 Hz / 82.4069 Hz
+  ---
+  duration_ms: 14.489177
+  type: 'test'
+  ...
+# Subtest: 48000 Hz / 110 Hz
+ok 8 - 48000 Hz / 110 Hz
+  ---
+  duration_ms: 14.257608
+  type: 'test'
+  ...
+# Subtest: 48000 Hz / 220 Hz
+ok 9 - 48000 Hz / 220 Hz
+  ---
+  duration_ms: 14.14661
+  type: 'test'
+  ...
+# Subtest: 48000 Hz / 440 Hz
+ok 10 - 48000 Hz / 440 Hz
+  ---
+  duration_ms: 14.66331
+  type: 'test'
+  ...
+# Subtest: 48000 Hz / 659.255 Hz
+ok 11 - 48000 Hz / 659.255 Hz
+  ---
+  duration_ms: 14.157496
+  type: 'test'
+  ...
+# Subtest: 48000 Hz / 880 Hz
+ok 12 - 48000 Hz / 880 Hz
+  ---
+  duration_ms: 14.151648
+  type: 'test'
+  ...
+# Subtest: digital silence no pitch
+ok 13 - digital silence no pitch
+  ---
+  duration_ms: 12.068486
+  type: 'test'
+  ...
+# Subtest: random noise not accepted
+ok 14 - random noise not accepted
+  ---
+  duration_ms: 30.684648
+  type: 'test'
+  ...
+# Subtest: sample gap creates epoch and support gap
+ok 15 - sample gap creates epoch and support gap
+  ---
+  duration_ms: 5.662612
+  type: 'test'
+  ...
+# Subtest: tempo map integration
+ok 16 - tempo map integration
+  ---
+  duration_ms: 0.680336
+  type: 'test'
+  ...
+# Subtest: demo reference monotonic
+ok 17 - demo reference monotonic
+  ---
+  duration_ms: 5.512676
+  type: 'test'
+  ...
+# Subtest: MIDI PPQ note-on/off with tempo
+ok 18 - MIDI PPQ note-on/off with tempo
+  ---
+  duration_ms: 1.086319
+  type: 'test'
+  ...
+# Subtest: reject polyphony
+ok 19 - reject polyphony
+  ---
+  duration_ms: 0.82181
+  type: 'test'
+  ...
+# Subtest: cents_-1200_free
+ok 20 - cents_-1200_free
+  ---
+  duration_ms: 1.091326
+  type: 'test'
+  ...
+# Subtest: cents_-1200_strict
+ok 21 - cents_-1200_strict
+  ---
+  duration_ms: 0.142995
+  type: 'test'
+  ...
+# Subtest: cents_-600_free
+ok 22 - cents_-600_free
+  ---
+  duration_ms: 0.078118
+  type: 'test'
+  ...
+# Subtest: cents_-600_strict
+ok 23 - cents_-600_strict
+  ---
+  duration_ms: 0.063375
+  type: 'test'
+  ...
+# Subtest: cents_-200_free
+ok 24 - cents_-200_free
+  ---
+  duration_ms: 0.077637
+  type: 'test'
+  ...
+# Subtest: cents_-200_strict
+ok 25 - cents_-200_strict
+  ---
+  duration_ms: 0.072991
+  type: 'test'
+  ...
+# Subtest: cents_-100_free
+ok 26 - cents_-100_free
+  ---
+  duration_ms: 0.058809
+  type: 'test'
+  ...
+# Subtest: cents_-100_strict
+ok 27 - cents_-100_strict
+  ---
+  duration_ms: 0.050846
+  type: 'test'
+  ...
+# Subtest: cents_-50_free
+ok 28 - cents_-50_free
+  ---
+  duration_ms: 0.545934
+  type: 'test'
+  ...
+# Subtest: cents_-50_strict
+ok 29 - cents_-50_strict
+  ---
+  duration_ms: 0.314705
+  type: 'test'
+  ...
+# Subtest: cents_-25_free
+ok 30 - cents_-25_free
+  ---
+  duration_ms: 0.900638
+  type: 'test'
+  ...
+# Subtest: cents_-25_strict
+ok 31 - cents_-25_strict
+  ---
+  duration_ms: 0.071207
+  type: 'test'
+  ...
+# Subtest: cents_0_free
+ok 32 - cents_0_free
+  ---
+  duration_ms: 0.210388
+  type: 'test'
+  ...
+# Subtest: cents_0_strict
+ok 33 - cents_0_strict
+  ---
+  duration_ms: 0.044898
+  type: 'test'
+  ...
+# Subtest: cents_25_free
+ok 34 - cents_25_free
+  ---
+  duration_ms: 0.072739
+  type: 'test'
+  ...
+# Subtest: cents_25_strict
+ok 35 - cents_25_strict
+  ---
+  duration_ms: 0.031979
+  type: 'test'
+  ...
+# Subtest: cents_50_free
+ok 36 - cents_50_free
+  ---
+  duration_ms: 0.029725
+  type: 'test'
+  ...
+# Subtest: cents_50_strict
+ok 37 - cents_50_strict
+  ---
+  duration_ms: 0.028653
+  type: 'test'
+  ...
+# Subtest: cents_100_free
+ok 38 - cents_100_free
+  ---
+  duration_ms: 0.110617
+  type: 'test'
+  ...
+# Subtest: cents_100_strict
+ok 39 - cents_100_strict
+  ---
+  duration_ms: 0.037607
+  type: 'test'
+  ...
+# Subtest: cents_200_free
+ok 40 - cents_200_free
+  ---
+  duration_ms: 0.030757
+  type: 'test'
+  ...
+# Subtest: cents_200_strict
+ok 41 - cents_200_strict
+  ---
+  duration_ms: 0.028763
+  type: 'test'
+  ...
+# Subtest: cents_600_free
+ok 42 - cents_600_free
+  ---
+  duration_ms: 0.028292
+  type: 'test'
+  ...
+# Subtest: cents_600_strict
+ok 43 - cents_600_strict
+  ---
+  duration_ms: 0.027201
+  type: 'test'
+  ...
+# Subtest: cents_1200_free
+ok 44 - cents_1200_free
+  ---
+  duration_ms: 0.027301
+  type: 'test'
+  ...
+# Subtest: cents_1200_strict
+ok 45 - cents_1200_strict
+  ---
+  duration_ms: 0.027451
+  type: 'test'
+  ...
+# Subtest: invalid_0_440
+ok 46 - invalid_0_440
+  ---
+  duration_ms: 0.02649
+  type: 'test'
+  ...
+# Subtest: invalid_440_0
+ok 47 - invalid_440_0
+  ---
+  duration_ms: 0.026761
+  type: 'test'
+  ...
+# Subtest: invalid_-1_440
+ok 48 - invalid_-1_440
+  ---
+  duration_ms: 0.02658
+  type: 'test'
+  ...
+# Subtest: octave
+ok 49 - octave
+  ---
+  duration_ms: 1.25961
+  type: 'test'
+  ...
+# Subtest: right
+ok 50 - right
+  ---
+  duration_ms: 0.181604
+  type: 'test'
+  ...
+# Subtest: halfstep
+ok 51 - halfstep
+  ---
+  duration_ms: 0.709491
+  type: 'test'
+  ...
+# Subtest: whole tone
+ok 52 - whole tone
+  ---
+  duration_ms: 0.19868
+  type: 'test'
+  ...
+# Subtest: silence
+ok 53 - silence
+  ---
+  duration_ms: 0.09249
+  type: 'test'
+  ...
+# Subtest: uncertain does not disappear
+ok 54 - uncertain does not disappear
+  ---
+  duration_ms: 0.213802
+  type: 'test'
+  ...
+# Subtest: traversing target briefly does not pass
+ok 55 - traversing target briefly does not pass
+  ---
+  duration_ms: 0.171328
+  type: 'test'
+  ...
+# Subtest: median sign cannot cancel opposing errors
+ok 56 - median sign cannot cancel opposing errors
+  ---
+  duration_ms: 0.233292
+  type: 'test'
+  ...
+# Subtest: gaps remain gaps
+ok 57 - gaps remain gaps
+  ---
+  duration_ms: 1.458861
+  type: 'test'
+  ...
+# Subtest: unattempted retained
+ok 58 - unattempted retained
+  ---
+  duration_ms: 0.25212
+  type: 'test'
+  ...
+# Subtest: strict octave rejects
+ok 59 - strict octave rejects
+  ---
+  duration_ms: 0.267604
+  type: 'test'
+  ...
+# Subtest: 50 cent boundary inclusive
+ok 60 - 50 cent boundary inclusive
+  ---
+  duration_ms: 0.221704
+  type: 'test'
+  ...
+1..60
+# tests 60
+# suites 0
+# pass 60
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 333.765987
