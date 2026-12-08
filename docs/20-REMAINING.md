@@ -93,3 +93,22 @@ Les lignes v0.3/v0.4 sont historiques. Voir [note v0.5](23-RELEASE-v0.5.md). Auc
 | R21–R23 | Cache actualisé, validation offline/upgrade/mobile, audit sécurité/licences, CI et release finale restent ouverts. |
 
 Priorité recommandée : **validation réelle des moteurs et du stockage**, puis rendu OSMD/MusicXML fiable et karaoké. Ne pas augmenter artificiellement le score, ne pas envoyer de voix ou partitions personnelles. Aucun score humain nouveau n'a été calculé en v0.5.
+
+## Avancement v0.6.0 — reprise prioritaire
+- R01/R08 : les parcours Chromium de la v0.5 ont passé sur Windows selon les logs utilisateur. Tester les nouveaux parcours v0.6, appareils mobiles physiques, permission, quota et récupération.
+- R02/R03 : parité native/Web validée par l'utilisateur v0.5 sur neuf conditions synthétiques ; échec commun de couverture sinusoïde 220 Hz (48/95) conservé. Script trois détecteurs fourni mais non exécuté ici. Valider voix annotées, profils, désaccords, limites de fenêtre, p95 et hashes runtime.
+- R04/R14 : indices rythmiques mono-événement, mesure signée et dénominateur fixe codés ; accompagnement à 100 % sur origine audio commune, diagnostic non persisté et écouteurs obligatoires. Restent détection spectrale/phonétique, latence matérielle, repisse, transport pause/seek/boucle, vitesse variable et validation E2E.
+- R06 : correction de rythme déclarée uniquement ; aucun test de calibration physique. Prioritaire : calibration entrée/sortie avec référence indépendante et vérification des interruptions.
+- R07/R16 : diagnostics moteurs note par note, superposition de médianes signées et réécoute opt-in temporaire codés. Restent comparaison courbes brutes et lecture synchronisée, provenance complète, gestion explicite des rapports provisoires.
+- R11 : visualiseur OSMD du MusicXML original optionnel, non validé ; reste installation/test réel, rendu de la voix sélectionnée synchronisé à la référence, reprise/volta/ties et tempo complet. SVG simplifié reste disponible.
+- R09 : ports de tests OS-assigned et deux serveurs vérifiés. Restent lockfile reproductible, CI, tests multi-OS, couverture E2E.
+- R05/R12/R15/R17–R23 : avancées précédentes seulement ; voir critères ci-dessus. ABC, catalogue étendu, format audio .khorus, édition graphique, Song Creator Audiveris/Demucs/BasicPitch, coaching adaptatif, offline complet et validation finale restent à réaliser.
+
+## Avancement 0.6.1
+Voir [note de version](25-RELEASE-v0.6.1.md). R14 : préécoute optionnelle, compte à rebours, vitesse 25–150 %, accompagnement original/synthétique et volume ; score désactivé pour ces modes non certifiés. Restent boucle, pause/reprise, synchronisation physique et validation de la repisse. R20 : préférences persistantes par profil et progression de vitesse à faire. R01 : test navigateur supplémentaire fourni, bloqué avant navigation dans l'environnement de développement. 156 tests Node réussis.
+
+## Avancement v0.6.3
+Voir [note de version](26-RELEASE-v0.6.3.md). Pistes locales et préférences par profil codées, installation contrôlée et tests Windows encore requis. Reste : dépendances reproductibles, boucle A–B, pause/reprise, vitesse adaptative, curseur OSMD, calibration et repisse.
+
+## Avancement v0.6.4
+Voir [note de version](27-RELEASE-v0.6.4.md). R14 : boucle A–B d'écoute, accélération fixe, pause/reprise, métronome à la noire, navigation et clic de note ; fichiers d'accompagnement distincts par rôle conservés pendant la session. Restent transport de chant/MP3 avec pause et répétition, adaptation au score, persistance des boucles, synchronisation OSMD et validation physique. R01/R09 : 179 tests Node, typecheck et fermeture de serveurs réussis ; navigateur Windows à confirmer. Dépendances optionnelles non modifiées.

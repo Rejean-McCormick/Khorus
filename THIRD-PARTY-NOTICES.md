@@ -6,3 +6,5 @@
 - SwiftF0 — modèle ONNX MIT, source `https://github.com/lars76/swift-f0`, fichier `swift_f0/model.onnx` issu du snapshot. Licence dans `public/models/SwiftF0-LICENSE.txt`. SHA-256 `6385e8c2ebc3872e82c9ff5946228de44cd3be77a750ea53698b7dbfe94b0a22`. Contrat du modèle consulté ; adaptateur JS écrit pour Khorus. Le runtime ONNX Web n'est pas redistribué dans le ZIP de base. Si installé, conserver ses licences/notices. Les autres dépôts restent des références de conception.
 
 - Praat / praat-parselmouth : outil Python facultatif appelé par le benchmark local, non redistribué. Vérifier les notices et licences de la version installée avant toute distribution intégrée. Aucun code Praat n’est copié dans le noyau.
+
+- OpenSheetMusicDisplay — intégration optionnelle du bundle npm 2.1.3, non redistribué dans le ZIP. Conserver la licence BSD-3-Clause et les notices des dépendances copiées par `setup:osmd`; vérifier le contenu réel et les droits avant distribution. Le visualiseur est un adaptateur Khorus, sans copie de code OSMD.

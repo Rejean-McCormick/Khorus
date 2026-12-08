@@ -1,0 +1,1096 @@
+
+> khorus@0.6.4 test
+> npm run build && node --test tests/*.test.mjs
+
+
+> khorus@0.6.4 build
+> node tools/build.mjs
+
+Khorus: dist/ ready
+TAP version 13
+# Subtest: MIDI: pistes de même nom et canal ont des identités différentes
+ok 1 - MIDI: pistes de même nom et canal ont des identités différentes
+  ---
+  duration_ms: 9.000447
+  type: 'test'
+  ...
+# DIAGNOSTIC: 4/4 en hauteur, aucune preuve des quatre attaques; ne pas présenter comme une réussite rythmique.
+# DIAGNOSTIC octave stricte: {"noteId":"a","status":"very_correct","accepted":true,"signedMedianCents":0.05747942993679089,"medianAbsErrorCents":0.6167832681242658,"stabilityCents":0.6131673759146669,"observedCoverage":1,"voicedCoverage":1,"inToleranceRatio":1,"inToleranceCoverage":1,"timingErrorMs":null,"flags":[]}
+# DIAGNOSTIC: seuil conforme au code mais trop large pour une mesure stricte de justesse.
+# Subtest: Modèle musical: IDs de notes dupliqués refusés
+ok 2 - Modèle musical: IDs de notes dupliqués refusés
+  ---
+  duration_ms: 1.349243
+  type: 'test'
+  ...
+# Subtest: Scoring: aucun échantillon après cutoff ne doit être noté
+ok 3 - Scoring: aucun échantillon après cutoff ne doit être noté
+  ---
+  duration_ms: 1.360982
+  type: 'test'
+  ...
+# Subtest: Scoring: config non valide doit être rejetée
+ok 4 - Scoring: config non valide doit être rejetée
+  ---
+  duration_ms: 0.281034
+  type: 'test'
+  ...
+# Subtest: Stockage: structure interne invalide doit être refusée ou isolée
+ok 5 - Stockage: structure interne invalide doit être refusée ou isolée
+  ---
+  duration_ms: 0.574065
+  type: 'test'
+  ...
+# Subtest: Diagnostic: une seule note tenue obtient quatre hauteurs justes sur quatre occurrences répétées
+ok 6 - Diagnostic: une seule note tenue obtient quatre hauteurs justes sur quatre occurrences répétées
+  ---
+  duration_ms: 203.745774
+  type: 'test'
+  ...
+# Subtest: Diagnostic: fondamentale 220 Hz avec harmonique 440 Hz dominante
+ok 7 - Diagnostic: fondamentale 220 Hz avec harmonique 440 Hz dominante
+  ---
+  duration_ms: 108.24989
+  type: 'test'
+  ...
+# Subtest: Diagnostic: ±100 cents accepte mathématiquement un demi-ton entier
+ok 8 - Diagnostic: ±100 cents accepte mathématiquement un demi-ton entier
+  ---
+  duration_ms: 0.574817
+  type: 'test'
+  ...
+# Subtest: 44100 Hz / 82.4069 Hz
+ok 9 - 44100 Hz / 82.4069 Hz
+  ---
+  duration_ms: 66.146869
+  type: 'test'
+  ...
+# Subtest: 44100 Hz / 110 Hz
+ok 10 - 44100 Hz / 110 Hz
+  ---
+  duration_ms: 28.040694
+  type: 'test'
+  ...
+# Subtest: 44100 Hz / 220 Hz
+ok 11 - 44100 Hz / 220 Hz
+  ---
+  duration_ms: 26.4037
+  type: 'test'
+  ...
+# Subtest: 44100 Hz / 440 Hz
+ok 12 - 44100 Hz / 440 Hz
+  ---
+  duration_ms: 15.667027
+  type: 'test'
+  ...
+# Subtest: 44100 Hz / 659.255 Hz
+ok 13 - 44100 Hz / 659.255 Hz
+  ---
+  duration_ms: 25.199485
+  type: 'test'
+  ...
+# Subtest: 44100 Hz / 880 Hz
+ok 14 - 44100 Hz / 880 Hz
+  ---
+  duration_ms: 21.865079
+  type: 'test'
+  ...
+# Subtest: 48000 Hz / 82.4069 Hz
+ok 15 - 48000 Hz / 82.4069 Hz
+  ---
+  duration_ms: 20.937891
+  type: 'test'
+  ...
+# Subtest: 48000 Hz / 110 Hz
+ok 16 - 48000 Hz / 110 Hz
+  ---
+  duration_ms: 21.735935
+  type: 'test'
+  ...
+# Subtest: 48000 Hz / 220 Hz
+ok 17 - 48000 Hz / 220 Hz
+  ---
+  duration_ms: 21.3915
+  type: 'test'
+  ...
+# Subtest: 48000 Hz / 440 Hz
+ok 18 - 48000 Hz / 440 Hz
+  ---
+  duration_ms: 33.769523
+  type: 'test'
+  ...
+# Subtest: 48000 Hz / 659.255 Hz
+ok 19 - 48000 Hz / 659.255 Hz
+  ---
+  duration_ms: 23.400183
+  type: 'test'
+  ...
+# Subtest: 48000 Hz / 880 Hz
+ok 20 - 48000 Hz / 880 Hz
+  ---
+  duration_ms: 22.408348
+  type: 'test'
+  ...
+# Subtest: digital silence no pitch
+ok 21 - digital silence no pitch
+  ---
+  duration_ms: 30.051891
+  type: 'test'
+  ...
+# Subtest: random noise not accepted
+ok 22 - random noise not accepted
+  ---
+  duration_ms: 51.78502
+  type: 'test'
+  ...
+# Subtest: sample gap creates epoch and support gap
+ok 23 - sample gap creates epoch and support gap
+  ---
+  duration_ms: 6.332676
+  type: 'test'
+  ...
+# Subtest: listen highlights actual note, not rest or expired note
+ok 24 - listen highlights actual note, not rest or expired note
+  ---
+  duration_ms: 1.0675
+  type: 'test'
+  ...
+# Subtest: same pitch repeated has distinct highlight and reaches past first staff page
+ok 25 - same pitch repeated has distinct highlight and reaches past first staff page
+  ---
+  duration_ms: 0.282616
+  type: 'test'
+  ...
+# Subtest: pedagogical version label hidden without removing approval status or unrelated words
+ok 26 - pedagogical version label hidden without removing approval status or unrelated words
+  ---
+  duration_ms: 2.982546
+  type: 'test'
+  ...
+# Subtest: reference playback exposes the actual scheduling origin and unchanged frequency
+ok 27 - reference playback exposes the actual scheduling origin and unchanged frequency
+  ---
+  duration_ms: 11.846497
+  type: 'test'
+  ...
+# Subtest: finite loop speeds cap at 150 without changing initial preference
+ok 28 - finite loop speeds cap at 150 without changing initial preference
+  ---
+  duration_ms: 1.394071
+  type: 'test'
+  ...
+# Subtest: click start rebases real note occurrences and keeps rests and target pitches
+ok 29 - click start rebases real note occurrences and keeps rests and target pitches
+  ---
+  duration_ms: 0.290458
+  type: 'test'
+  ...
+# Subtest: metronome follows beat grid, tempo changes, rests and speed
+ok 30 - metronome follows beat grid, tempo changes, rests and speed
+  ---
+  duration_ms: 0.677762
+  type: 'test'
+  ...
+# Subtest: clicks share exact playback origin and never change melody frequency
+ok 31 - clicks share exact playback origin and never change melody frequency
+  ---
+  duration_ms: 0.706195
+  type: 'test'
+  ...
+# Subtest: tempo map integration
+ok 32 - tempo map integration
+  ---
+  duration_ms: 0.873196
+  type: 'test'
+  ...
+# Subtest: demo reference monotonic
+ok 33 - demo reference monotonic
+  ---
+  duration_ms: 8.526403
+  type: 'test'
+  ...
+# Subtest: MIDI PPQ note-on/off with tempo
+ok 34 - MIDI PPQ note-on/off with tempo
+  ---
+  duration_ms: 1.507282
+  type: 'test'
+  ...
+# Subtest: reject polyphony
+ok 35 - reject polyphony
+  ---
+  duration_ms: 1.188742
+  type: 'test'
+  ...
+# Subtest: chant libre: tempo différent, début retardé, trois notes justes
+ok 36 - chant libre: tempo différent, début retardé, trois notes justes
+  ---
+  duration_ms: 3.705646
+  type: 'test'
+  ...
+# Subtest: chant libre: une transposition ne modifie pas les assignations
+ok 37 - chant libre: une transposition ne modifie pas les assignations
+  ---
+  duration_ms: 2.065874
+  type: 'test'
+  ...
+# Subtest: chant libre: octave libre conserve les frontières et les notes
+ok 38 - chant libre: octave libre conserve les frontières et les notes
+  ---
+  duration_ms: 1.204786
+  type: 'test'
+  ...
+# Subtest: chant libre: une tenue ne devient pas quatre attaques
+ok 39 - chant libre: une tenue ne devient pas quatre attaques
+  ---
+  duration_ms: 0.602799
+  type: 'test'
+  ...
+# Subtest: chant libre: notes répétées distinctes avec silence
+ok 40 - chant libre: notes répétées distinctes avec silence
+  ---
+  duration_ms: 0.415626
+  type: 'test'
+  ...
+# Subtest: chant libre: silence -> incertain, pas note juste
+ok 41 - chant libre: silence -> incertain, pas note juste
+  ---
+  duration_ms: 0.240692
+  type: 'test'
+  ...
+# Subtest: alignement: chaque segment au plus une fois
+ok 42 - alignement: chaque segment au plus une fois
+  ---
+  duration_ms: 0.437619
+  type: 'test'
+  ...
+# Subtest: wait: 300 ms en continu, octave libre
+ok 43 - wait: 300 ms en continu, octave libre
+  ---
+  duration_ms: 0.386012
+  type: 'test'
+  ...
+# Subtest: wait: demi-ton erroné et interruptions empêchent de valider
+ok 44 - wait: demi-ton erroné et interruptions empêchent de valider
+  ---
+  duration_ms: 1.292859
+  type: 'test'
+  ...
+# Subtest: wait: trous audio non cumulés
+ok 45 - wait: trous audio non cumulés
+  ---
+  duration_ms: 3.03892
+  type: 'test'
+  ...
+# Subtest: chronologie de référence chevauchante refusée
+ok 46 - chronologie de référence chevauchante refusée
+  ---
+  duration_ms: 0.667957
+  type: 'test'
+  ...
+# Subtest: frames non monotones refusées
+ok 47 - frames non monotones refusées
+  ---
+  duration_ms: 1.413631
+  type: 'test'
+  ...
+# Subtest: tempo non monotone refusé
+ok 48 - tempo non monotone refusé
+  ---
+  duration_ms: 15.957715
+  type: 'test'
+  ...
+# Subtest: UltraStar version 1: BPM, convention, exclusions
+ok 49 - UltraStar version 1: BPM, convention, exclusions
+  ---
+  duration_ms: 1.574743
+  type: 'test'
+  ...
+# Subtest: UltraStar legacy: conventions explicitement séparées, jamais choisies automatiquement
+ok 50 - UltraStar legacy: conventions explicitement séparées, jamais choisies automatiquement
+  ---
+  duration_ms: 0.842049
+  type: 'test'
+  ...
+# Subtest: UltraStar relatif refusé
+ok 51 - UltraStar relatif refusé
+  ---
+  duration_ms: 0.371971
+  type: 'test'
+  ...
+# Subtest: restauration validateData refuse profil invalide, chansons dupliquées
+ok 52 - restauration validateData refuse profil invalide, chansons dupliquées
+  ---
+  duration_ms: 1.319459
+  type: 'test'
+  ...
+# Subtest: restauration valide et remplacement explicite
+ok 53 - restauration valide et remplacement explicite
+  ---
+  duration_ms: 0.377529
+  type: 'test'
+  ...
+# Subtest: SwiftF0 resampling: fréquence de sortie, DC, pas de NaN
+ok 54 - SwiftF0 resampling: fréquence de sortie, DC, pas de NaN
+  ---
+  duration_ms: 46.609699
+  type: 'test'
+  ...
+# Subtest: SwiftF0 contrat simulé: fenêtres, silence, timestamps (pas inférence réelle)
+ok 55 - SwiftF0 contrat simulé: fenêtres, silence, timestamps (pas inférence réelle)
+  ---
+  duration_ms: 33.313746
+  type: 'test'
+  ...
+# Subtest: MXL: décompression et intégrité du conteneur (DOM simulé)
+ok 56 - MXL: décompression et intégrité du conteneur (DOM simulé)
+  ---
+  duration_ms: 18.525095
+  type: 'test'
+  ...
+# Subtest: pack: deterministic namespace, reference and unapproved import
+ok 57 - pack: deterministic namespace, reference and unapproved import
+  ---
+  duration_ms: 8.998434
+  type: 'test'
+  ...
+# Subtest: pack: changes create new identities, supplied approval ignored
+ok 58 - pack: changes create new identities, supplied approval ignored
+  ---
+  duration_ms: 5.838321
+  type: 'test'
+  ...
+# Subtest: pack: reject unknown format, duplicate entries, overlap and invalid rights
+ok 59 - pack: reject unknown format, duplicate entries, overlap and invalid rights
+  ---
+  duration_ms: 3.468758
+  type: 'test'
+  ...
+# Subtest: pack: install, reject duplicate, remove without touching main catalog
+ok 60 - pack: install, reject duplicate, remove without touching main catalog
+  ---
+  duration_ms: 4.248424
+  type: 'test'
+  ...
+# Subtest: pack: snapshot preserves local approval in separate property, legacy accepted
+ok 61 - pack: snapshot preserves local approval in separate property, legacy accepted
+  ---
+  duration_ms: 1.329605
+  type: 'test'
+  ...
+# Subtest: pack: rejects namespace collision and duplicate packs on restore
+ok 62 - pack: rejects namespace collision and duplicate packs on restore
+  ---
+  duration_ms: 0.941209
+  type: 'test'
+  ...
+# Subtest: cents_-1200_free
+ok 63 - cents_-1200_free
+  ---
+  duration_ms: 1.000989
+  type: 'test'
+  ...
+# Subtest: cents_-1200_strict
+ok 64 - cents_-1200_strict
+  ---
+  duration_ms: 0.146651
+  type: 'test'
+  ...
+# Subtest: cents_-600_free
+ok 65 - cents_-600_free
+  ---
+  duration_ms: 0.098338
+  type: 'test'
+  ...
+# Subtest: cents_-600_strict
+ok 66 - cents_-600_strict
+  ---
+  duration_ms: 0.063757
+  type: 'test'
+  ...
+# Subtest: cents_-200_free
+ok 67 - cents_-200_free
+  ---
+  duration_ms: 0.07935
+  type: 'test'
+  ...
+# Subtest: cents_-200_strict
+ok 68 - cents_-200_strict
+  ---
+  duration_ms: 0.076776
+  type: 'test'
+  ...
+# Subtest: cents_-100_free
+ok 69 - cents_-100_free
+  ---
+  duration_ms: 0.060271
+  type: 'test'
+  ...
+# Subtest: cents_-100_strict
+ok 70 - cents_-100_strict
+  ---
+  duration_ms: 0.052178
+  type: 'test'
+  ...
+# Subtest: cents_-50_free
+ok 71 - cents_-50_free
+  ---
+  duration_ms: 0.245851
+  type: 'test'
+  ...
+# Subtest: cents_-50_strict
+ok 72 - cents_-50_strict
+  ---
+  duration_ms: 1.268853
+  type: 'test'
+  ...
+# Subtest: cents_-25_free
+ok 73 - cents_-25_free
+  ---
+  duration_ms: 0.121303
+  type: 'test'
+  ...
+# Subtest: cents_-25_strict
+ok 74 - cents_-25_strict
+  ---
+  duration_ms: 0.05942
+  type: 'test'
+  ...
+# Subtest: cents_0_free
+ok 75 - cents_0_free
+  ---
+  duration_ms: 0.038918
+  type: 'test'
+  ...
+# Subtest: cents_0_strict
+ok 76 - cents_0_strict
+  ---
+  duration_ms: 0.041022
+  type: 'test'
+  ...
+# Subtest: cents_25_free
+ok 77 - cents_25_free
+  ---
+  duration_ms: 0.030557
+  type: 'test'
+  ...
+# Subtest: cents_25_strict
+ok 78 - cents_25_strict
+  ---
+  duration_ms: 0.028102
+  type: 'test'
+  ...
+# Subtest: cents_50_free
+ok 79 - cents_50_free
+  ---
+  duration_ms: 0.027782
+  type: 'test'
+  ...
+# Subtest: cents_50_strict
+ok 80 - cents_50_strict
+  ---
+  duration_ms: 0.027211
+  type: 'test'
+  ...
+# Subtest: cents_100_free
+ok 81 - cents_100_free
+  ---
+  duration_ms: 0.027732
+  type: 'test'
+  ...
+# Subtest: cents_100_strict
+ok 82 - cents_100_strict
+  ---
+  duration_ms: 0.027632
+  type: 'test'
+  ...
+# Subtest: cents_200_free
+ok 83 - cents_200_free
+  ---
+  duration_ms: 0.027642
+  type: 'test'
+  ...
+# Subtest: cents_200_strict
+ok 84 - cents_200_strict
+  ---
+  duration_ms: 0.027151
+  type: 'test'
+  ...
+# Subtest: cents_600_free
+ok 85 - cents_600_free
+  ---
+  duration_ms: 0.02672
+  type: 'test'
+  ...
+# Subtest: cents_600_strict
+ok 86 - cents_600_strict
+  ---
+  duration_ms: 0.030937
+  type: 'test'
+  ...
+# Subtest: cents_1200_free
+ok 87 - cents_1200_free
+  ---
+  duration_ms: 0.030536
+  type: 'test'
+  ...
+# Subtest: cents_1200_strict
+ok 88 - cents_1200_strict
+  ---
+  duration_ms: 0.038037
+  type: 'test'
+  ...
+# Subtest: invalid_0_440
+ok 89 - invalid_0_440
+  ---
+  duration_ms: 0.028032
+  type: 'test'
+  ...
+# Subtest: invalid_440_0
+ok 90 - invalid_440_0
+  ---
+  duration_ms: 0.027672
+  type: 'test'
+  ...
+# Subtest: invalid_-1_440
+ok 91 - invalid_-1_440
+  ---
+  duration_ms: 0.026159
+  type: 'test'
+  ...
+# Subtest: octave
+ok 92 - octave
+  ---
+  duration_ms: 1.11397
+  type: 'test'
+  ...
+# Subtest: right
+ok 93 - right
+  ---
+  duration_ms: 0.204579
+  type: 'test'
+  ...
+# Subtest: halfstep
+ok 94 - halfstep
+  ---
+  duration_ms: 0.831113
+  type: 'test'
+  ...
+# Subtest: whole tone
+ok 95 - whole tone
+  ---
+  duration_ms: 0.15921
+  type: 'test'
+  ...
+# Subtest: silence
+ok 96 - silence
+  ---
+  duration_ms: 0.11265
+  type: 'test'
+  ...
+# Subtest: uncertain does not disappear
+ok 97 - uncertain does not disappear
+  ---
+  duration_ms: 0.234354
+  type: 'test'
+  ...
+# Subtest: traversing target briefly does not pass
+ok 98 - traversing target briefly does not pass
+  ---
+  duration_ms: 0.270157
+  type: 'test'
+  ...
+# Subtest: median sign cannot cancel opposing errors
+ok 99 - median sign cannot cancel opposing errors
+  ---
+  duration_ms: 0.215125
+  type: 'test'
+  ...
+# Subtest: gaps remain gaps
+ok 100 - gaps remain gaps
+  ---
+  duration_ms: 3.138841
+  type: 'test'
+  ...
+# Subtest: unattempted retained
+ok 101 - unattempted retained
+  ---
+  duration_ms: 0.31814
+  type: 'test'
+  ...
+# Subtest: strict octave rejects
+ok 102 - strict octave rejects
+  ---
+  duration_ms: 0.31841
+  type: 'test'
+  ...
+# Subtest: 50 cent boundary inclusive
+ok 103 - 50 cent boundary inclusive
+  ---
+  duration_ms: 0.242866
+  type: 'test'
+  ...
+# Subtest: énergie: la tenue continue ne crée pas trois attaques
+ok 104 - énergie: la tenue continue ne crée pas trois attaques
+  ---
+  duration_ms: 1.523206
+  type: 'test'
+  ...
+# Subtest: énergie: trois articulations de même hauteur sans silence numérique
+ok 105 - énergie: trois articulations de même hauteur sans silence numérique
+  ---
+  duration_ms: 88.001817
+  type: 'test'
+  ...
+# Subtest: énergie: frames sans RMS indépendant ne fabriquent aucune attaque
+ok 106 - énergie: frames sans RMS indépendant ne fabriquent aucune attaque
+  ---
+  duration_ms: 0.713916
+  type: 'test'
+  ...
+# Subtest: intervalles manuels: ordre des notes et secondes indépendants du pitch
+ok 107 - intervalles manuels: ordre des notes et secondes indépendants du pitch
+  ---
+  duration_ms: 0.450199
+  type: 'test'
+  ...
+# Subtest: intervalles refusés "1 0 .5"
+ok 108 - intervalles refusés "1 0 .5"
+  ---
+  duration_ms: 0.233342
+  type: 'test'
+  ...
+# Subtest: intervalles refusés "1 0 0.5\\n1 0.6 1"
+ok 109 - intervalles refusés "1 0 0.5\\n1 0.6 1"
+  ---
+  duration_ms: 0.104167
+  type: 'test'
+  ...
+# Subtest: intervalles refusés "1 0.7 1\\n2 0.2 0.6"
+ok 110 - intervalles refusés "1 0.7 1\\n2 0.2 0.6"
+  ---
+  duration_ms: 0.146931
+  type: 'test'
+  ...
+# Subtest: intervalles refusés "4 0 1"
+ok 111 - intervalles refusés "4 0 1"
+  ---
+  duration_ms: 0.068343
+  type: 'test'
+  ...
+# Subtest: intervalles refusés "1 0 3"
+ok 112 - intervalles refusés "1 0 3"
+  ---
+  duration_ms: 0.443969
+  type: 'test'
+  ...
+# Subtest: intervalles refusés "1 1 1"
+ok 113 - intervalles refusés "1 1 1"
+  ---
+  duration_ms: 0.460554
+  type: 'test'
+  ...
+# Subtest: intervalles refusés "1 -1 1"
+ok 114 - intervalles refusés "1 -1 1"
+  ---
+  duration_ms: 0.128403
+  type: 'test'
+  ...
+# Subtest: intervalles refusés "1 0 NaN"
+ok 115 - intervalles refusés "1 0 NaN"
+  ---
+  duration_ms: 0.061172
+  type: 'test'
+  ...
+# Subtest: intervalles refusés ""
+ok 116 - intervalles refusés ""
+  ---
+  duration_ms: 0.047481
+  type: 'test'
+  ...
+# Subtest: replay: note omise reste au dénominateur, même résultat après JSON
+ok 117 - replay: note omise reste au dénominateur, même résultat après JSON
+  ---
+  duration_ms: 11.905917
+  type: 'test'
+  ...
+# Subtest: replay: assignations dupliquées ou croisées refusées
+ok 118 - replay: assignations dupliquées ou croisées refusées
+  ---
+  duration_ms: 0.316838
+  type: 'test'
+  ...
+# Subtest: replay: limite de capture ne peut pas récompenser le futur
+ok 119 - replay: limite de capture ne peut pas récompenser le futur
+  ---
+  duration_ms: 0.237748
+  type: 'test'
+  ...
+# Subtest: micro: annulation avant résolution de permission libère les pistes
+ok 120 - micro: annulation avant résolution de permission libère les pistes
+  ---
+  duration_ms: 3.169358
+  type: 'test'
+  ...
+# Subtest: micro: annulation pendant chargement worklet libère le stream
+ok 121 - micro: annulation pendant chargement worklet libère le stream
+  ---
+  duration_ms: 0.31169
+  type: 'test'
+  ...
+# Subtest: comparaison: alignement manuel complet uniquement, paramètres et versions identiques
+ok 122 - comparaison: alignement manuel complet uniquement, paramètres et versions identiques
+  ---
+  duration_ms: 1.368253
+  type: 'test'
+  ...
+# Subtest: coach: 300 ms continuous, octave allowed; no transposition
+ok 123 - coach: 300 ms continuous, octave allowed; no transposition
+  ---
+  duration_ms: 2.758658
+  type: 'test'
+  ...
+# Subtest: coach: repeated target requires observed release, not one continuous note
+ok 124 - coach: repeated target requires observed release, not one continuous note
+  ---
+  duration_ms: 1.012866
+  type: 'test'
+  ...
+# Subtest: coach: retry does not inflate first attempt and skip preserves denominator
+ok 125 - coach: retry does not inflate first attempt and skip preserves denominator
+  ---
+  duration_ms: 0.247984
+  type: 'test'
+  ...
+# Subtest: coach: interrupted hold does not accumulate; stop retains full range
+ok 126 - coach: interrupted hold does not accumulate; stop retains full range
+  ---
+  duration_ms: 0.435096
+  type: 'test'
+  ...
+# Subtest: coach: unobserved time and invalid quiet frames do not count as release
+ok 127 - coach: unobserved time and invalid quiet frames do not count as release
+  ---
+  duration_ms: 0.303037
+  type: 'test'
+  ...
+# Subtest: phrase anchors validation and order
+ok 128 - phrase anchors validation and order
+  ---
+  duration_ms: 0.399252
+  type: 'test'
+  ...
+# Subtest: phrase anchors: 1.5x then .6x duration ratio, target pitches irrelevant
+ok 129 - phrase anchors: 1.5x then .6x duration ratio, target pitches irrelevant
+  ---
+  duration_ms: 3.697093
+  type: 'test'
+  ...
+# Subtest: phrase anchors: continuous segment crossing boundary remains ambiguous
+ok 130 - phrase anchors: continuous segment crossing boundary remains ambiguous
+  ---
+  duration_ms: 0.334925
+  type: 'test'
+  ...
+# Subtest: PCM blocks: bounded, contiguous, exact first index, released on take
+ok 131 - PCM blocks: bounded, contiguous, exact first index, released on take
+  ---
+  duration_ms: 0.764412
+  type: 'test'
+  ...
+# Subtest: Swift capture timestamps offset at native sample clock, support cannot precede PCM
+ok 132 - Swift capture timestamps offset at native sample clock, support cannot precede PCM
+  ---
+  duration_ms: 0.402216
+  type: 'test'
+  ...
+# Subtest: coach: stop between notes retains unattempted notes, explicit skip is exported
+ok 133 - coach: stop between notes retains unattempted notes, explicit skip is exported
+  ---
+  duration_ms: 0.224899
+  type: 'test'
+  ...
+# Subtest: diagnostic detector agreement integrates overlapping support; octave disagreement separate
+ok 134 - diagnostic detector agreement integrates overlapping support; octave disagreement separate
+  ---
+  duration_ms: 12.103394
+  type: 'test'
+  ...
+# Subtest: maintien : changement d’époque invalide la continuité
+ok 135 - maintien : changement d’époque invalide la continuité
+  ---
+  duration_ms: 0.368095
+  type: 'test'
+  ...
+# Subtest: capture finale Swift : le micro est libéré avant le calcul, pas de substitution si résultat absent
+ok 136 - capture finale Swift : le micro est libéré avant le calcul, pas de substitution si résultat absent
+  ---
+  duration_ms: 21.033125
+  type: 'test'
+  ...
+# Subtest: Swift rééchantillonnage refuse un échantillon non fini
+ok 137 - Swift rééchantillonnage refuse un échantillon non fini
+  ---
+  duration_ms: 4.267873
+  type: 'test'
+  ...
+# Subtest: catalogue: cinq mélodies déterministes, monodiques, à approuver
+ok 138 - catalogue: cinq mélodies déterministes, monodiques, à approuver
+  ---
+  duration_ms: 13.494381
+  type: 'test'
+  ...
+# Subtest: catalogue: recherche française insensible aux accents et filtre origine
+ok 139 - catalogue: recherche française insensible aux accents et filtre origine
+  ---
+  duration_ms: 2.12971
+  type: 'test'
+  ...
+# Subtest: éditeur: modification et révision immutable, jamais approuvée automatiquement
+ok 140 - éditeur: modification et révision immutable, jamais approuvée automatiquement
+  ---
+  duration_ms: 2.081698
+  type: 'test'
+  ...
+# Subtest: éditeur: undo/redo et branche après annulation
+ok 141 - éditeur: undo/redo et branche après annulation
+  ---
+  duration_ms: 2.294719
+  type: 'test'
+  ...
+# Subtest: éditeur: brouillon fourni ou retourné ne peut muter l’historique
+ok 142 - éditeur: brouillon fourni ou retourné ne peut muter l’historique
+  ---
+  duration_ms: 1.899723
+  type: 'test'
+  ...
+# Subtest: éditeur: refuser chevauchement, durée nulle et syllabe invalide sans modifier la révision
+ok 143 - éditeur: refuser chevauchement, durée nulle et syllabe invalide sans modifier la révision
+  ---
+  duration_ms: 1.681735
+  type: 'test'
+  ...
+# Subtest: portée: Do4 ligne supplémentaire, Mi4 première ligne, Fa5 dernière
+ok 144 - portée: Do4 ligne supplémentaire, Mi4 première ligne, Fa5 dernière
+  ---
+  duration_ms: 0.363548
+  type: 'test'
+  ...
+# Subtest: stockage: migrer le format historique et copier sans alias
+ok 145 - stockage: migrer le format historique et copier sans alias
+  ---
+  duration_ms: 3.765235
+  type: 'test'
+  ...
+# Subtest: stockage: protection contre conflit entre onglets
+ok 146 - stockage: protection contre conflit entre onglets
+  ---
+  duration_ms: 1.022191
+  type: 'test'
+  ...
+# Subtest: stockage: refus de version future et contenu corrompu
+ok 147 - stockage: refus de version future et contenu corrompu
+  ---
+  duration_ms: 0.427555
+  type: 'test'
+  ...
+# Subtest: stockage: indisponibilité IndexedDB sans écriture silencieuse localStorage
+ok 148 - stockage: indisponibilité IndexedDB sans écriture silencieuse localStorage
+  ---
+  duration_ms: 0.640045
+  type: 'test'
+  ...
+# Subtest: historique coach séparé et compatible avec sauvegardes anciennes
+ok 149 - historique coach séparé et compatible avec sauvegardes anciennes
+  ---
+  duration_ms: 3.636552
+  type: 'test'
+  ...
+# Subtest: historique coach: résumé gonflé et tentatives invalides refusés
+ok 150 - historique coach: résumé gonflé et tentatives invalides refusés
+  ---
+  duration_ms: 1.126287
+  type: 'test'
+  ...
+# Subtest: paquet .khorus: aller-retour, durées/hauteurs/paroles exactes et approbation réinitialisée
+ok 151 - paquet .khorus: aller-retour, durées/hauteurs/paroles exactes et approbation réinitialisée
+  ---
+  duration_ms: 2.748784
+  type: 'test'
+  ...
+# Subtest: paquet .khorus: corruption, troncature et archives inattendues refusées
+ok 152 - paquet .khorus: corruption, troncature et archives inattendues refusées
+  ---
+  duration_ms: 0.897573
+  type: 'test'
+  ...
+# Subtest: rhythm independent of pitch and signed errors
+ok 153 - rhythm independent of pitch and signed errors
+  ---
+  duration_ms: 1.673733
+  type: 'test'
+  ...
+# Subtest: rhythm one onset cannot satisfy repeated notes
+ok 154 - rhythm one onset cannot satisfy repeated notes
+  ---
+  duration_ms: 0.183787
+  type: 'test'
+  ...
+# Subtest: rhythm manual offset only changes rhythm
+ok 155 - rhythm manual offset only changes rhythm
+  ---
+  duration_ms: 0.197568
+  type: 'test'
+  ...
+# Subtest: rhythm cutoff excludes future and retains denominator
+ok 156 - rhythm cutoff excludes future and retains denominator
+  ---
+  duration_ms: 0.198419
+  type: 'test'
+  ...
+# Subtest: rhythm invalid params and duplicate onsets rejected
+ok 157 - rhythm invalid params and duplicate onsets rejected
+  ---
+  duration_ms: 0.298459
+  type: 'test'
+  ...
+# Subtest: backing must match tempo and fit selected range
+ok 158 - backing must match tempo and fit selected range
+  ---
+  duration_ms: 0.179029
+  type: 'test'
+  ...
+# Subtest: replay encodes only chosen PCM, copies before transfer
+ok 159 - replay encodes only chosen PCM, copies before transfer
+  ---
+  duration_ms: 0.672144
+  type: 'test'
+  ...
+# Subtest: replay never fabricates samples on a gap or invalid input
+ok 160 - replay never fabricates samples on a gap or invalid input
+  ---
+  duration_ms: 0.134112
+  type: 'test'
+  ...
+# Subtest: replay bounded allocation
+ok 161 - replay bounded allocation
+  ---
+  duration_ms: 0.287733
+  type: 'test'
+  ...
+# Subtest: per-note agreement is target blind, preserves unobserved windows
+ok 162 - per-note agreement is target blind, preserves unobserved windows
+  ---
+  duration_ms: 0.837582
+  type: 'test'
+  ...
+# Subtest: rhythm restored report rejects inflated count and inconsistent note
+ok 163 - rhythm restored report rejects inflated count and inconsistent note
+  ---
+  duration_ms: 0.457229
+  type: 'test'
+  ...
+# Subtest: preview policy: direct, first attempt, every attempt, first note only
+ok 164 - preview policy: direct, first attempt, every attempt, first note only
+  ---
+  duration_ms: 1.472409
+  type: 'test'
+  ...
+# Subtest: first attempt identity includes singer, revision, range, speed, octave and mode
+ok 165 - first attempt identity includes singer, revision, range, speed, octave and mode
+  ---
+  duration_ms: 0.221354
+  type: 'test'
+  ...
+# Subtest: media plan: original file offset independent of speed, selected span scales
+ok 166 - media plan: original file offset independent of speed, selected span scales
+  ---
+  duration_ms: 0.312441
+  type: 'test'
+  ...
+# Subtest: media plan rejects invalid rates, short files and invalid offsets
+ok 167 - media plan rejects invalid rates, short files and invalid offsets
+  ---
+  duration_ms: 0.248655
+  type: 'test'
+  ...
+# Subtest: practice speed changes duration, never the target frequency or note ID
+ok 168 - practice speed changes duration, never the target frequency or note ID
+  ---
+  duration_ms: 0.361775
+  type: 'test'
+  ...
+# Subtest: native guide sets pitch preservation, original offset and rate, then cleans up
+ok 169 - native guide sets pitch preservation, original offset and rate, then cleans up
+  ---
+  duration_ms: 2.152946
+  type: 'test'
+  ...
+# Subtest: native guide abort during metadata releases file and rejects pending preparation
+ok 170 - native guide abort during metadata releases file and rejects pending preparation
+  ---
+  duration_ms: 0.808158
+  type: 'test'
+  ...
+# Subtest: replay is outside report and independently visible
+ok 171 - replay is outside report and independently visible
+  ---
+  duration_ms: 1.825832
+  type: 'test'
+  ...
+# Subtest: replay ignores pre-roll discontinuity outside requested interval
+ok 172 - replay ignores pre-roll discontinuity outside requested interval
+  ---
+  duration_ms: 0.586975
+  type: 'test'
+  ...
+# Subtest: replay gaps return labelled longest real excerpt, never interpolated or concatenated
+ok 173 - replay gaps return labelled longest real excerpt, never interpolated or concatenated
+  ---
+  duration_ms: 0.325751
+  type: 'test'
+  ...
+# Subtest: replay reports unavailable rather than silently hiding on invalid or absent PCM
+ok 174 - replay reports unavailable rather than silently hiding on invalid or absent PCM
+  ---
+  duration_ms: 0.144749
+  type: 'test'
+  ...
+# Subtest: replay clipped tail is labelled partial and bounded
+ok 175 - replay clipped tail is labelled partial and bounded
+  ---
+  duration_ms: 0.230227
+  type: 'test'
+  ...
+# Subtest: saved backing keys distinguish revision and role
+ok 176 - saved backing keys distinguish revision and role
+  ---
+  duration_ms: 1.013007
+  type: 'test'
+  ...
+# Subtest: backing preserves bytes and original offset, refuses changed passage
+ok 177 - backing preserves bytes and original offset, refuses changed passage
+  ---
+  duration_ms: 0.801959
+  type: 'test'
+  ...
+# Subtest: reject malformed saved tracks
+ok 178 - reject malformed saved tracks
+  ---
+  duration_ms: 2.769525
+  type: 'test'
+  ...
+# Subtest: preferences whitelist and never persist microphone or headphone consent
+ok 179 - preferences whitelist and never persist microphone or headphone consent
+  ---
+  duration_ms: 2.727371
+  type: 'test'
+  ...
+1..179
+# tests 179
+# suites 0
+# pass 179
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 822.015799

@@ -1,0 +1,231 @@
+{
+  "base": "znapshot_Khorus_12061857.zip (0.5.0)",
+  "target": "0.6.1",
+  "files": [
+    {
+      "path": ".gitignore",
+      "oldSha256": "806217ebcb428561d3fd08055460cfa7a5af58de6854e076b20f2ef10241de9b",
+      "newSha256": "1cb07e777d920362f62422de4cf763374be45b9ada9274d9a83882b8ed592c13"
+    },
+    {
+      "path": "AGENTS.md",
+      "oldSha256": "0fc48eb214fe4965bd8e1aeea6df913bd82516e53900c7ad0e9d8f42cba9cc94",
+      "newSha256": "ae3fc26e071e0ed8086b00c2582d120ee847169257d7a1a5c7c5e3d3f3063cbb"
+    },
+    {
+      "path": "README.md",
+      "oldSha256": "a6b0a19fd9f4f49605e6cdd4647f254cf8760a322970400f45b73075ec2b71b6",
+      "newSha256": "67fc3f5c6279dfb53fd5f56936e1dcb7e2f19bfc1f380497403a8be3de87d8cc"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.md",
+      "oldSha256": "ea19571ecfd11833c9556bfb8f5d9c4804ae20365ff7df091ba857efd96e6a82",
+      "newSha256": "006742b27dcaca2fe58365ec76e57d49f68edd57a9b3465caee451344ead95cc"
+    },
+    {
+      "path": "UPDATE-v0.6.1.md",
+      "oldSha256": null,
+      "newSha256": "be56695455590035d54aa1a464f98ee4392b85ef9b203a253ace314c049cea67"
+    },
+    {
+      "path": "docs/18-IMPLEMENTATION-STATUS.md",
+      "oldSha256": "38475ea4a6944cc15d35caab216984da1af766483ebadb2385a489292db65601",
+      "newSha256": "5c55ca97344709473a3cc68030dd6276ebc746da97130ddddb9204c4c2d58301"
+    },
+    {
+      "path": "docs/20-REMAINING.md",
+      "oldSha256": "f59a3a343334714ad96d093ce52d2bae7bfda51ca14a2f28a0f52ae037a85601",
+      "newSha256": "738f9c6ff858aa6ce0828ded953bd76def9282c4876da674c7b1a139efe48b5c"
+    },
+    {
+      "path": "docs/24-RELEASE-v0.6.md",
+      "oldSha256": null,
+      "newSha256": "9e0e7954977bc064b30fa500ab80309e9f7988953893c1c0c46656f5e5a4940e"
+    },
+    {
+      "path": "docs/25-RELEASE-v0.6.1.md",
+      "oldSha256": null,
+      "newSha256": "93116f3873a0509622f8fbbd388c0bd6b702e425d4d5d77c676860bb794f1b03"
+    },
+    {
+      "path": "docs/README.md",
+      "oldSha256": "1cf82ef3e46b4ebfd230291e095064df2f2f7ab1e3d577dab328b425501fabd3",
+      "newSha256": "00c3113330b7aa1b99de1d74c9192f55927ded6bb80176861bda854d197a8619"
+    },
+    {
+      "path": "docs/validation/benchmark-v0.6.1.txt",
+      "oldSha256": null,
+      "newSha256": "71f9fedf6e9cb5a10678abab60ea8c950c42fe84e62613b974e63de2be0bc9cf"
+    },
+    {
+      "path": "docs/validation/benchmark-v0.6.txt",
+      "oldSha256": null,
+      "newSha256": "b333738019ab1a4502af1531efe40a6ff1cd43ff3c74f0db7aaf263ed490fdea"
+    },
+    {
+      "path": "docs/validation/browser-v0.6.1.txt",
+      "oldSha256": null,
+      "newSha256": "8184b7d5febdfc50c90498902a5c29d66ecde4158e3b5762e2557aced0f5914d"
+    },
+    {
+      "path": "docs/validation/browser-v0.6.txt",
+      "oldSha256": null,
+      "newSha256": "ae2b64aabcd9e479b8f01c90787ec42d8af12ce483e2f42919a1f8fecfc126a9"
+    },
+    {
+      "path": "docs/validation/typecheck-v0.6.1.txt",
+      "oldSha256": null,
+      "newSha256": "e89ac6272a73a1c2810912030117f77fd5f499ee7a7eed22c12e2c80398a8630"
+    },
+    {
+      "path": "docs/validation/typecheck-v0.6.txt",
+      "oldSha256": null,
+      "newSha256": "6f6ee392dfaab5157d4add14a1054c8cae183080cd1e830a0307c61774dfe84d"
+    },
+    {
+      "path": "docs/validation/unit-tests-v0.6.1.txt",
+      "oldSha256": null,
+      "newSha256": "854c4dfcc94ea50d4016d24a0d5a63e74af517f7e69dbad7e6b9b1dbbbf36e38"
+    },
+    {
+      "path": "docs/validation/unit-tests-v0.6.txt",
+      "oldSha256": null,
+      "newSha256": "48efebcd5d97d99ef1773761806ad3ad3003f14af8523a4d0139f9afb198d8f1"
+    },
+    {
+      "path": "package.json",
+      "oldSha256": "64aaa64d088493a9f1bfb424669552960b3a0a16202914aa550e55a6bf6f33b1",
+      "newSha256": "4213f4703e533a7c544c725e1ad0895496ed65afb1291a919c2c4747c51945ed"
+    },
+    {
+      "path": "public/icon.svg",
+      "oldSha256": null,
+      "newSha256": "568fad1e27968bffdaf46619d48ca9a5dd6388c45290f0dc5bcb209780b3209b"
+    },
+    {
+      "path": "public/index.html",
+      "oldSha256": "2cc20f787043d22dab424070840e38c397d69fd838566279ee7c71990efc0270",
+      "newSha256": "6517db0cea29a18cf75e5e0e11f7ded24d66351d149082a63db390d367d93297"
+    },
+    {
+      "path": "public/sw.js",
+      "oldSha256": "7d5255051290c7a1d05dcc6d3ec13802ac7aa0046e93b3901971e3c6adfdc08c",
+      "newSha256": "f5576400cb0af85f63e9795bfee74be18853cb80feff6d7db0cc4f780c504560"
+    },
+    {
+      "path": "src/app.ts",
+      "oldSha256": "e50bbc3f5f7b61824823c71bcf947e51b38aeef828af47f820e85324353834f9",
+      "newSha256": "e1c1c35e78df098dd8e58910b360b47571459c6ab467092973e286c6a0b49b09"
+    },
+    {
+      "path": "src/audio.ts",
+      "oldSha256": "8f743e840a558b9065673ac0050fd13f3c3ed960093666e7d25764d7b4c0f14a",
+      "newSha256": "68f35ee5005f518ca2d20a9065d8b04cf44387956c1fb605b6979796d4bf5d6f"
+    },
+    {
+      "path": "src/compare.ts",
+      "oldSha256": "3edd5ea5e0ab33da7d1399f1042f35330851388092237c6c2565192f1fe2a54b",
+      "newSha256": "b95f6d1955f21bfdbd70308a4a859e57e2481b944a709ff28d0343b0caddd68e"
+    },
+    {
+      "path": "src/detector-agreement.ts",
+      "oldSha256": "c4a4b624d9c8d9f9a307982843d71b7b0bf52b357fb99294c895ca8a1d1f687c",
+      "newSha256": "57a7bd1b53742617ccffaa7a1d465242b6a8799a0ff0176ffcd46ca6ede1bb65"
+    },
+    {
+      "path": "src/media-guide.ts",
+      "oldSha256": null,
+      "newSha256": "3df5e4a44bf0dfc2118d0fb905ba0df8c9e64e522bc594f818ccbef6df30ee11"
+    },
+    {
+      "path": "src/osmd-viewer.ts",
+      "oldSha256": null,
+      "newSha256": "5f37bf1bab57ce5aec0e1029569a5e359730572eee0a248d916b9dc1bfa95d15"
+    },
+    {
+      "path": "src/practice-options.ts",
+      "oldSha256": null,
+      "newSha256": "bb3bcc21e4e86d83d54d0109a35c4fefeee261136f8801d719f7b594cc4706b3"
+    },
+    {
+      "path": "src/rhythm.ts",
+      "oldSha256": null,
+      "newSha256": "9d65893cf037963e5e575e89a76c273553f82a453821ad30a4b3b9ea5a1e0fd4"
+    },
+    {
+      "path": "src/storage.ts",
+      "oldSha256": "17ccee97c68a2f28828a5a91dabdd7d37e43ae5909fda0c4931086cc4b724639",
+      "newSha256": "99fe4fffafe905450f1b80b21b6b3d9281ac290ddc6e2730affddfcca27a97f2"
+    },
+    {
+      "path": "src/transport.ts",
+      "oldSha256": null,
+      "newSha256": "323f0b669f91520c971c331ce1a692d1ad8c16f3d52ce909c4620bb6609724d7"
+    },
+    {
+      "path": "tests/v06.test.mjs",
+      "oldSha256": null,
+      "newSha256": "125475a234048f01b7fad5ab56efaedd8ea2584f80b7f140c5bdd59abc3d99f2"
+    },
+    {
+      "path": "tests/v061.test.mjs",
+      "oldSha256": null,
+      "newSha256": "8657294fbca5e5c18da878d9f681e3b6047635b67eb87e88d3f00b45be4a8346"
+    },
+    {
+      "path": "tools/browser-smoke.py",
+      "oldSha256": "2afc375585198d4c33979a4646934148aface1f14b6a7a6835b1e74bff1ea1f3",
+      "newSha256": "95b4723816d8dc0ddd09ede8411135bebab0b28c98ec8f27889b19d86614f4e5"
+    },
+    {
+      "path": "tools/karaoke-browser-smoke.py",
+      "oldSha256": null,
+      "newSha256": "59aba1b9743640402fe25efedc7dee9da42800904b9cb58350e96bcf268ee168"
+    },
+    {
+      "path": "tools/library-browser-smoke.py",
+      "oldSha256": "2c64a2e4e3cc89ccff5d8c9238c61d90d460ea3938884337393cf209bbcb1499",
+      "newSha256": "050891166bb8f3c2dff62711b6054a8a80ece4fd57994a7336c34a796d430759"
+    },
+    {
+      "path": "tools/osmd-browser-smoke.py",
+      "oldSha256": null,
+      "newSha256": "91450c6501de77ee824a5090cf61de6fa7dd6543ee7de15c59ba7c8a99a11f20"
+    },
+    {
+      "path": "tools/practice-browser-smoke.py",
+      "oldSha256": null,
+      "newSha256": "97d6ed32f13957f63ce9ef66038a5ede1622b9cf2bf36095a7fa2752b1dda3cf"
+    },
+    {
+      "path": "tools/serve.mjs",
+      "oldSha256": "7e21da9c07512934ac29805250cc3c6ce461b17f9a4f489860e55a5646b8961d",
+      "newSha256": "a3545e290ef02cf2ca12e0d664c2a067565da0c8c9209c5e9f09bfbe47326648"
+    },
+    {
+      "path": "tools/setup-osmd.mjs",
+      "oldSha256": null,
+      "newSha256": "a61600506aa9bccd88c6c721f7d52e8b876ef45dc22d1bee8a2be5598846c162"
+    },
+    {
+      "path": "tools/swift-browser-diagnostic.py",
+      "oldSha256": "75084d9c82b8b6222f7d0261f2055781810a635a24015421188a96cfa8199134",
+      "newSha256": "64be6339ddc3006fe06bc3d5916ab8b81918be7dcc39ad83cf08ae5f403f7ea0"
+    },
+    {
+      "path": "tools/swift-browser-smoke.py",
+      "oldSha256": "47931e62cd9c09d1754065e1070f7d1a20811c30a4d381cb80e0e89446946abb",
+      "newSha256": "5f2f1eae25c2f5aad620e3bb6a8672b03e261e144826351b7ef67a6b37e8137d"
+    },
+    {
+      "path": "tools/test_server.py",
+      "oldSha256": null,
+      "newSha256": "638aaa99b2415da02e7334c1c4cb1297f680a9949228a35038dc6c930bd4010b"
+    },
+    {
+      "path": "tools/voice-benchmark-three.py",
+      "oldSha256": null,
+      "newSha256": "0482df6b673bab68a9401d5863dd348a4a05bfcc7c56b900182b31a64e7c6eb2"
+    }
+  ]
+}

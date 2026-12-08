@@ -1,0 +1,2 @@
+PASS isolated ports and bounded shutdown after failure
+PASS both child processes stopped; cleanup idempotent

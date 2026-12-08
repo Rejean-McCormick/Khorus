@@ -1,6 +1,6 @@
 {
   "name": "khorus",
-  "version": "0.5.0",
+  "version": "0.6.4+range.1",
   "private": true,
   "type": "module",
   "engines": {
@@ -14,7 +14,8 @@
     "typecheck": "tsc --noEmit",
     "bench": "node tools/bench.mjs",
     "setup:swift": "node tools/setup-swift.mjs",
-    "replay": "node tools/replay.mjs"
+    "replay": "node tools/replay.mjs",
+    "setup:osmd": "node tools/setup-osmd.mjs"
   },
   "devDependencies": {
     "typescript": "5.8.3"

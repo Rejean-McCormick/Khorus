@@ -1,5 +1,6 @@
+import {addBuiltinLyrics} from './catalog-lyrics.js';
 import {digest,validateSong,type Song,type MusicNote} from './music.js';
-/** Public-domain traditional tunes, hand-entered simplified exercises (no lyrics or recordings). */
+/** Public-domain traditional tunes, hand-entered simplified exercises (no recordings; lyrics added after computing musical identity). */
 const tunes=[
  {id:'frere-jacques',title:'Frère Jacques',bpm:90, pitches:[60,62,64,60,60,62,64,60,64,65,67,64,65,67,67,69,67,65,64,60,67,69,67,65,64,60,60,55,60,60,55,60], durations:[1,1,1,1,1,1,1,1,1,1,2,1,1,2,.5,.5,.5,.5,1,1,.5,.5,.5,.5,1,1,1,1,2,1,1,2]},
  {id:'au-clair',title:'Au clair de la lune',bpm:86,pitches:[60,60,60,62,64,62,60,64,62,62,60,60,60,60,62,64,62,60,64,62,62,60],durations:[1,1,1,1,2,2,1,1,1,1,4,1,1,1,1,2,2,1,1,1,1,4]},
@@ -9,9 +10,9 @@ const tunes=[
 ];
 export async function catalog():Promise<Song[]>{return Promise.all(tunes.map(async t=>{
  let beat=0;const notes=t.pitches.map((midi,i)=>{const duration=t.durations?.[i]??(i%7===6?2:1);const n={id:`${t.id}:${i}`,midi,beat,duration};beat+=duration;return n;});
- const tempos=[{beat:0,bpm:t.bpm}];const song:Song={id:`catalog-${t.id}-1`,title:t.title,voice:'Mélodie simplifiée',notes,tempos,sourceHash:await digest(JSON.stringify({notes,tempos})),approved:false,warnings:['Transcription pédagogique simplifiée, à vérifier à l’écoute. Mélodie traditionnelle ou œuvre du domaine public ; aucun enregistrement ni paroles inclus.']};validateSong(song);return song;
+ const tempos=[{beat:0,bpm:t.bpm}];const song:Song={id:`catalog-${t.id}-1`,title:t.title,voice:'Mélodie simplifiée',notes,tempos,sourceHash:await digest(JSON.stringify({notes,tempos})),approved:false,warnings:['Transcription pédagogique simplifiée, à vérifier à l’écoute. Mélodie traditionnelle ou œuvre du domaine public ; aucun enregistrement ni paroles inclus.']};const enriched=addBuiltinLyrics(song);validateSong(enriched);return enriched;
 }));}
-export function filterSongs(songs:Song[],query:string,kind:string){const norm=(s:string)=>s.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase();const q=norm(query.trim());return songs.filter(s=>(kind==='all'||(kind==='catalog'?s.id.startsWith('catalog-')||s.id.startsWith('demo-'):!s.id.startsWith('catalog-')&&!s.id.startsWith('demo-')))&&norm(s.title+' '+s.voice).includes(q));}
+export function filterSongs(songs:Song[],query:string,kind:string){const norm=(s:string)=>s.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase();const q=norm(query.trim());return songs.filter(s=>(kind==='all'||(kind==='exercise'?s.exercise===true:kind==='catalog'?s.id.startsWith('catalog-')||s.id.startsWith('demo-'):!s.id.startsWith('catalog-')&&!s.id.startsWith('demo-')))&&norm(s.title+' '+s.voice).includes(q));}
 export type MelodyDraft={title:string;notes:MusicNote[];tempos:Song['tempos']};
 export class MelodyEditor {
  private history:MelodyDraft[];private cursor=0;

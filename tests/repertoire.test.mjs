@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {parseRepertoire,installRepertoire,removeRepertoire,validateRepertoires} from '../dist/repertoire.js';
+import {emptyData,nextSnapshot,readSnapshot} from '../dist/idb.js';
+import {catalog} from '../dist/library.js';
+import {reference} from '../dist/music.js';
+const fixture={format:'khorus-repertoire',schemaVersion:1,id:'example',title:'Example',version:'1',songs:[{id:'one',title:'Exercise',source:'Example source',rights:'Test data',description:'Test',notes:[{midi:60,beat:0,duration:1},{midi:62,beat:1,duration:1}],tempos:[{beat:0,bpm:100}]}]};
+const parse=x=>parseRepertoire(JSON.stringify(x));
+test('pack: deterministic namespace, reference and unapproved import',async()=>{const a=await parse(fixture),b=await parse(fixture);assert.deepEqual(a,b);assert.equal(a.songs[0].approved,false);assert.match(a.songs[0].id,/^pack:example:one:/);assert.equal(reference(a.songs[0],0,2)[0].targetMidi,60);});
+test('pack: changes create new identities, supplied approval ignored',async()=>{const a=await parse(fixture),x=structuredClone(fixture);x.songs[0].notes[0].midi=61;x.songs[0].approved=true;const b=await parse(x);assert.notEqual(a.songs[0].id,b.songs[0].id);assert.equal(b.songs[0].approved,false);});
+test('pack: reject unknown format, duplicate entries, overlap and invalid rights',async()=>{for(const mutate of [p=>p.schemaVersion=2,p=>p.songs.push(p.songs[0]),p=>p.songs[0].notes[1].beat=.5,p=>p.songs[0].rights='',p=>p.id='../bad']){const x=structuredClone(fixture);mutate(x);await assert.rejects(parse(x));}});
+test('pack: install, reject duplicate, remove without touching main catalog',async()=>{const core=await catalog(),p=await parse(fixture),installed=installRepertoire([],p);assert.equal(installed.length,1);assert.throws(()=>installRepertoire(installed,p));assert.deepEqual(removeRepertoire(installed,p.id),[]);assert.deepEqual(await catalog(),core);});
+test('pack: snapshot preserves local approval in separate property, legacy accepted',async()=>{const d=emptyData(),p=await parse(fixture);p.songs[0].approved=true;d.repertoires=[p];const s=readSnapshot(nextSnapshot(undefined,-1,d));assert.equal(s.data.songs.length,0);assert.equal(s.data.repertoires[0].songs[0].approved,true);assert.doesNotThrow(()=>readSnapshot(nextSnapshot(undefined,-1,emptyData())));});
+test('pack: rejects namespace collision and duplicate packs on restore',async()=>{const p=await parse(fixture);assert.throws(()=>validateRepertoires([p,p]));const bad=structuredClone(p);bad.songs[0].id='catalog-a';assert.throws(()=>validateRepertoires([bad]));assert.throws(()=>nextSnapshot(undefined,-1,{...emptyData(),songs:p.songs}));});

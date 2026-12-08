@@ -1,0 +1,7 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {trackKey,prefsKey,validateTrack,validatePreferences,resolveTrack} from '../dist/practice-memory.js';
+const track={songId:'s1',kind:'song',firstNote:2,offset:4.25,name:'a.wav',type:'audio/wav',lastModified:1,audio:new Blob(['audio'])};
+test('saved backing keys distinguish revision and role',()=>{assert.notEqual(trackKey('s1','song'),trackKey('s1','instrumental'));assert.notEqual(trackKey('s1','song'),trackKey('s2','song'));assert.notEqual(trackKey('s1','song'),prefsKey('s1'));});
+test('backing preserves bytes and original offset, refuses changed passage',async()=>{const {file,offset}=resolveTrack(track,2);assert.equal(await file.text(),'audio');assert.equal(file.name,'a.wav');assert.equal(offset,4.25);assert.throws(()=>resolveTrack(track,1),/passage/);});
+test('reject malformed saved tracks',()=>{for(const x of [{offset:-1},{offset:NaN},{firstNote:0},{kind:'melody'},{audio:new Blob([])}])assert.throws(()=>validateTrack({...track,...x}));});
+test('preferences whitelist and never persist microphone or headphone consent',()=>{assert.deepEqual(validatePreferences({speed:'75','preview-policy':'never','octave-free':true,headphones:true,'keep-voice':true,'backing-volume':'45',countdown:'3'}),{'preview-policy':'never',countdown:'3',speed:'75','backing-volume':'45','octave-free':true});assert.deepEqual(validatePreferences({speed:'5',mode:'invalid',tolerance:'100','backing-volume':'NaN'}),{});});

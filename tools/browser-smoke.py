@@ -1,5 +1,6 @@
 """Optional: pip install playwright; Chromium installed; npm run build first."""
 import math, struct, wave, tempfile, os, subprocess, time, pathlib
+from test_server import start_server, stop_server
 from playwright.sync_api import sync_playwright, expect
 root=pathlib.Path(__file__).resolve().parents[1]
 with tempfile.TemporaryDirectory() as tmp:
@@ -7,7 +8,7 @@ with tempfile.TemporaryDirectory() as tmp:
     with wave.open(str(wav),'wb') as w:
         w.setnchannels(1);w.setsampwidth(2);w.setframerate(48000)
         w.writeframes(b''.join(struct.pack('<h',int(6500*math.sin(2*math.pi*440*i/48000))) for i in range(48000*12)))
-    server=subprocess.Popen(['node','tools/serve.mjs'],cwd=root,env={**os.environ,'PORT':'4174'},stdout=subprocess.DEVNULL)
+    server,url=start_server()
     try:
         time.sleep(.5)
         with sync_playwright() as p:
@@ -15,7 +16,7 @@ with tempfile.TemporaryDirectory() as tmp:
             browser=p.chromium.launch(**({'executable_path':executable} if executable else {}),headless=True,args=['--no-sandbox','--use-fake-ui-for-media-stream','--use-fake-device-for-media-stream',f'--use-file-for-fake-audio-capture={wav}'])
             context=browser.new_context(permissions=['microphone'],viewport={'width':1360,'height':900})
             page=context.new_page();errors=[];page.on('pageerror',lambda error: errors.append(str(error)))
-            page.goto('http://127.0.0.1:4174/');expect(page.locator('#song-info')).to_contain_text('25 notes')
+            page.goto(url);expect(page.locator('#song-info')).to_contain_text('25 notes')
             page.screenshot(path=str(root/'smoke-desktop.png'),full_page=True)
             page.get_by_role('button',name='Bibliothèque').click();page.locator('#import-file').set_input_files(str(root/'fixtures/test-a4.musicxml'));page.get_by_role('button',name='Choisir cette voix').click();expect(page.locator('#song-info')).to_contain_text('2 notes');expect(page.locator('#start')).to_be_disabled();page.get_by_role('button',name='Approuver cette mélodie').click();expect(page.locator('#start')).to_be_enabled()
             page.locator('#mode').select_option('note');page.locator('#start').click();expect(page.locator('#report-warnings')).to_contain_text('Maintien de 300 ms réussi',timeout=20000);print('PASS microphone A4, maintien 300 ms')
@@ -28,4 +29,4 @@ with tempfile.TemporaryDirectory() as tmp:
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'mobile overflow'
             assert not errors, errors;print('PASS mobile viewport, no JS exceptions');browser.close()
     finally:
-        server.terminate();server.wait(timeout=5)
+        stop_server(server)

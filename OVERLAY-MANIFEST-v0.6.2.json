@@ -1,0 +1,20 @@
+{
+  "base": "0.6.1",
+  "version": "0.6.2",
+  "files": {
+    "package.json": "3d12220795f23120332cae934058cf90b8f025f15dcf9b2d797db245a6a0bf2d",
+    "public/index.html": "fd3d924c4d01fe8a771045d31fe619b97925e4a9c42003229e80ad7437eb835e",
+    "public/sw.js": "5005e2f0265749d77c9ab8075ef749aaff124ba69331911e6e1a158b6391b301",
+    "src/app.ts": "211c5fdb861b080ef6d0609d8c55f08ee35e40be266047a58ebe6be43233ec32",
+    "src/audio.ts": "e24a18f09357f7dd80056b0480f1e8938fc72abd02b9ffcb0f7f16d02d0fe888",
+    "src/transport.ts": "81787a0d19e23c071dc3e0caf1f4bfac79609f2513a3c31c12ddad720b8f82e8",
+    "tools/test_server.py": "39d4decf83d7752135686932b7214cb4c09786cfaf0dbc81b4b2bf70f591f5b4",
+    "tools/test-server-smoke.py": "59670fcad392e022f738e440003fe6be1294b3567dd2de93cf037e940f358f7d",
+    "tools/practice-browser-smoke.py": "1b9b42f9195643bae5f5a2dadb4c05e9d8db94347d9d365f045e96259a034871",
+    "tools/karaoke-browser-smoke.py": "da0ee8f6baf025dc4fda0abc5f205156432d50ebfdc0b9236064c083e2e50904",
+    "tests/v062.test.mjs": "ab24778756806c25f0afeaf90b2b716c7ce62576ac340a75d74b65953e0ba66f",
+    "UPDATE-v0.6.2.md": "14bcb3e0a2db05b9aa5fca5e8604f265ec170bd22353ab69155fcca7568461c6",
+    "README.md": "ef160feb6dc0a63b8ed18db619e74897efc3f00a226dc0269d0ac7ce5080c1f3",
+    "AGENTS.md": "e6c0121ad96a7cad379bc4090df574d1ffc23039330a3c3a42113758d7f195a6"
+  }
+}

@@ -1,4 +1,4 @@
-# 18 — État de livraison Khorus 0.5.0
+# 18 — État de livraison Khorus 0.6.0
 
 Les docs 01–17 décrivent la cible. Cette page et [la note de version](23-RELEASE-v0.5.md) décrivent le code effectivement livré. L'[état v0.1](18-IMPLEMENTATION-STATUS-v0.1.md) est archivé. Le [backlog](20-REMAINING.md) est la liste de reprise pour l'agent. Le build n'est pas un MVP certifié P0–P3.
 
@@ -33,3 +33,7 @@ Voir [22-RELEASE-v0.4.md](22-RELEASE-v0.4.md) et [20-REMAINING.md](20-REMAINING.
 
 ## Ajouts v0.5.0
 Voir [23-RELEASE-v0.5.md](23-RELEASE-v0.5.md). 138 tests Node, 15 nouveaux, typecheck et bench réussis. Bibliothèque, révisions, ZIP mélodie seule, stockage IndexedDB et historique coach codés. Chromium bloqué avant assertions ; pas de validation réelle IndexedDB, UI ou ONNX.
+
+
+## Mise à jour v0.6 (état le plus récent)
+Voir [24-RELEASE-v0.6.md](24-RELEASE-v0.6.md). 149 tests, TypeScript et bench exécutés ; v0.5 Chromium/IndexedDB et parité synthétique SwiftF0 validés par logs Windows utilisateur. v0.6 transport backing, rythme, replay opt-in, diagnostic moteurs par note, comparaison médianes, ports isolés et visualiseur OSMD optionnel codés. Aucun nouveau parcours navigateur ni moteur OSMD exécuté ici ; chant humain et calibration toujours ouverts. Les tableaux précédents sont historiques.

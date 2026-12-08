@@ -1,3 +1,4 @@
+import {addBuiltinLyrics} from './catalog-lyrics.js';
 import type { ReferenceNote } from './contracts.js';
 import { midiHz } from './scoring.js';
 export interface MusicNote {
@@ -21,6 +22,8 @@ export interface Song {
     warnings: string[];
     sourceHash: string;
     approved: boolean;
+    /** Optional local pedagogical classification; not part of the musical identity. */
+    exercise?: boolean;
 }
 export const noteName = (m: number) => ['Do', 'Do♯', 'Ré', 'Ré♯', 'Mi', 'Fa', 'Fa♯', 'Sol', 'Sol♯', 'La', 'Si♭', 'Si'][((Math.round(m) % 12) + 12) % 12] + (Math.floor(Math.round(m) / 12) - 1);
 export async function digest(data: string | ArrayBuffer) { const bytes = typeof data === 'string' ? new TextEncoder().encode(data) : data; const h = await crypto.subtle.digest('SHA-256', bytes); return Array.from(new Uint8Array(h), b => b.toString(16).padStart(2, '0')).join(''); }
@@ -34,7 +37,7 @@ export function secondsAt(beat: number, tempos: Tempo[]) { let sec = 0, last = 0
 export function reference(song: Song, from: number, to: number, speed = 1): ReferenceNote[] { if (!Number.isFinite(speed) || speed<=0) throw Error('Vitesse invalide.'); const notes = song.notes.slice(from, to); if (!notes.length)
     return []; const base = secondsAt(notes[0].beat, song.tempos); return notes.map(n => ({ id: n.id, targetMidi: n.midi, targetHz: midiHz(n.midi), startSec: (secondsAt(n.beat, song.tempos) - base) / speed, endSec: (secondsAt(n.beat + n.duration, song.tempos) - base) / speed })); }
 export function validateSong(s: Song) {
-    if (!s || typeof s.id !== 'string' || !s.id || typeof s.title !== 'string' || s.title.length > 512 || typeof s.voice !== 'string' || typeof s.sourceHash !== 'string' || typeof s.approved !== 'boolean' || !Array.isArray(s.warnings) || !s.warnings.every(w=>typeof w==='string') || !Array.isArray(s.notes) || !s.notes.length || s.notes.length > 20000) throw Error('Mélodie invalide ou trop longue.');
+    if (!s || typeof s.id !== 'string' || !s.id || typeof s.title !== 'string' || s.title.length > 512 || typeof s.voice !== 'string' || typeof s.sourceHash !== 'string' || typeof s.approved !== 'boolean' || (s.exercise!==undefined&&typeof s.exercise!=='boolean') || !Array.isArray(s.warnings) || !s.warnings.every(w=>typeof w==='string') || !Array.isArray(s.notes) || !s.notes.length || s.notes.length > 20000) throw Error('Mélodie invalide ou trop longue.');
     let end = -Infinity; const ids = new Set<string>();
     for (const n of s.notes) {
         if (!n || typeof n.id !== 'string' || !n.id || ids.has(n.id) || ![n.beat,n.duration,n.midi,n.beat+n.duration].every(Number.isFinite) || n.beat<0 || n.duration<=0 || n.midi<0 || n.midi>127 || (n.lyric!==undefined&&(typeof n.lyric!=='string'||n.lyric.length>1024)) || (n.measure!==undefined&&typeof n.measure!=='string')) throw Error('Note ou identité invalide.');
@@ -166,4 +169,4 @@ export async function parseMusicXML(xml: string): Promise<Song[]> {
         throw Error('Aucune voix monodique valide trouvée.');
     return result;
 }
-export async function demoSong(): Promise<Song> { const pitches = [64, 64, 64, 64, 64, 64, 64, 67, 60, 62, 64, 65, 65, 65, 65, 65, 64, 64, 64, 64, 62, 62, 64, 62, 67]; const durations = [1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2]; let beat = 0; const notes = pitches.map((midi, i) => { const n = { id: `demo:${i}`, midi, beat, duration: durations[i] }; beat += n.duration; return n; }); return { id: 'demo-jingle-bells-v1', title: 'Vive le vent — refrain simplifié', voice: 'Mélodie', notes, tempos: [{ beat: 0, bpm: 100 }], warnings: [], sourceHash: await digest(JSON.stringify(notes)), approved: true }; }
+export async function demoSong(): Promise<Song> { const pitches = [64, 64, 64, 64, 64, 64, 64, 67, 60, 62, 64, 65, 65, 65, 65, 65, 64, 64, 64, 64, 62, 62, 64, 62, 67]; const durations = [1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2]; let beat = 0; const notes = pitches.map((midi, i) => { const n = { id: `demo:${i}`, midi, beat, duration: durations[i] }; beat += n.duration; return n; }); return addBuiltinLyrics({ id: 'demo-jingle-bells-v1', title: 'Vive le vent — refrain simplifié', voice: 'Mélodie', notes, tempos: [{ beat: 0, bpm: 100 }], warnings: [], sourceHash: await digest(JSON.stringify(notes)), approved: true }); }

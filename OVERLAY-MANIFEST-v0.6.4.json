@@ -1,0 +1,101 @@
+{
+  "base": "0.6.3+repertoire.2.listen.2",
+  "target": "0.6.4",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "oldSha256": "e92db934e9d9a4047f40a73efc741bb3fdeeeedc223673feca2fef2d475bf3ba",
+      "newSha256": "c161261b784cb7ded47349bd23bbae0e833941c44fe669d7920de55bc4229acf"
+    },
+    {
+      "path": "README.md",
+      "oldSha256": "5ba3d172b38519d443e9b6a331f5ba77f5f298ae27a174fbb0bbe2b1998a7b43",
+      "newSha256": "90a4af423b2567a930177f0d24bc8f4e67608027932bba891061860a2d923ce7"
+    },
+    {
+      "path": "UPDATE-v0.6.4.md",
+      "oldSha256": null,
+      "newSha256": "322f02be053584efb52062a5f7d9db81129c95157abd24007a3934ec2a3946c6"
+    },
+    {
+      "path": "docs/20-REMAINING.md",
+      "oldSha256": "1b14a39f122ca5648231e6578be32bcfdc4e50e64b2124e4da6bacd0b434788c",
+      "newSha256": "9784ac246f5340505d5b8f93c26740363b47c7ca3d4da0139f2cc8a8dd1ba96e"
+    },
+    {
+      "path": "docs/27-RELEASE-v0.6.4.md",
+      "oldSha256": null,
+      "newSha256": "734bd117d4a9254f8ad5557ddf5bd966128e8c3cb4a552048202e100e1f0cc38"
+    },
+    {
+      "path": "docs/validation/browser-v0.6.4.txt",
+      "oldSha256": null,
+      "newSha256": "4a7a03d071651506c4d6126758105ce138f9507da727d0a97061f1ecf5a76dba"
+    },
+    {
+      "path": "docs/validation/test-server-v0.6.4.txt",
+      "oldSha256": null,
+      "newSha256": "3bb3a1be7a1f5b63789588569e7bf3e76c3f51df11e15a2870a1cf2cf3fc006b"
+    },
+    {
+      "path": "docs/validation/typecheck-v0.6.4.txt",
+      "oldSha256": null,
+      "newSha256": "ec4ee411636d156085e3c0a5e81408251141b70fd4bc2156dd2d7d16fa0c74c5"
+    },
+    {
+      "path": "docs/validation/unit-tests-v0.6.4.txt",
+      "oldSha256": null,
+      "newSha256": "4f23fe747885efd0e15a3eaa71ca836dbebb52e32666cc49cbf97627733f5d26"
+    },
+    {
+      "path": "package.json",
+      "oldSha256": "742a36132d39bc15be87aba6da26c63ecb5dff41710b586ce9dc2595c863fbb1",
+      "newSha256": "e0212dad3f7031244984977bac025dec8fa5bca43c213b02a13f989f7f5d9802"
+    },
+    {
+      "path": "public/index.html",
+      "oldSha256": "e3e76419d11f4abc83c11c336bb9293090ac583bad45a5d3db7ca3e3abc391a6",
+      "newSha256": "be529d6338ee620a8688c0d401aa2942b45ca111eca5e022f5061385b508d81d"
+    },
+    {
+      "path": "public/style.css",
+      "oldSha256": "4d9b03bb98d6375d879b712e3a6e4a8f164bb93d8bb03858337eee36baf5c84d",
+      "newSha256": "3ccb31d44d763aacdebdb23643294c26fa7bff2e2db45e8fa5b6ccef4bef6bc0"
+    },
+    {
+      "path": "public/sw.js",
+      "oldSha256": "004806a2907262450b79adf0b10124838d1c9b09e80e5600767d641f6974e666",
+      "newSha256": "3ca9caedb0a2e225f158c8b1abb1160be520ac218432500de3de284373e907ef"
+    },
+    {
+      "path": "src/app.ts",
+      "oldSha256": "6e83caad2f73c33a3e428bb2b4054ede0e0c36a9dfbc3b37c1c455c523fdbc05",
+      "newSha256": "1879a3bfc2f2b5cbb19a6fc98e7ee2ce50a5b3083a3ce5c2191455ee54a3693c"
+    },
+    {
+      "path": "src/audio.ts",
+      "oldSha256": "2718371bfb1aa2cf1af1cfe5c0b83363de2608eae9a682d5c493d7782182a601",
+      "newSha256": "75d5e8efe7dbd08d6dc629e36b91403e665447ea03889409c9ffc6cf7d85bbed"
+    },
+    {
+      "path": "src/listen-transport.ts",
+      "oldSha256": null,
+      "newSha256": "2cfd6e0332b10b0cc67c307febe5e3edd5f5fd51eb5e48ed77fa55d9aee9a25b"
+    },
+    {
+      "path": "src/practice-memory-ui.ts",
+      "oldSha256": "c60e903cf0ccbe756977dfb0058fb3ba6c0c0914832c8ffb756227f3e0049b21",
+      "newSha256": "6d5273ba1647bccd80b825c714b867015020c586d8b1cb84ed166a438226453d"
+    },
+    {
+      "path": "tests/listen-transport.test.mjs",
+      "oldSha256": null,
+      "newSha256": "0842849b8755879499df64c7fa8e384b48ee9f198879359dfa28c3fe9249d7a0"
+    },
+    {
+      "path": "tools/listen-transport-browser-smoke.py",
+      "oldSha256": null,
+      "newSha256": "7ec94234873f5e09b1460182a1fc76a7348827043568aea850cac7f24f86ced5"
+    }
+  ]
+}

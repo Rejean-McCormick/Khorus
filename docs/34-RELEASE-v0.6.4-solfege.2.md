@@ -1,0 +1,13 @@
+# Khorus 0.6.4+solfege.2
+
+Base : archive complète 0.6.4+solfege.1.
+
+- Onglet Solfège / Pratique dédié, avec premier exercice par défaut, sélection de mélodie et passage distincte en mémoire pendant la navigation. Le moteur et les contrôles communs sont réutilisés, sans dupliquer les IDs DOM, ni ouvrir deux microphones. Le mode chant ne propose plus Solfège dans son menu. Les anciens réglages `mode=solfege` restaurés dans le studio reviennent au mode phrase. Les réglages communs (tolérance, octave, compte à rebours) restent partagés ; le choix de préparation est conservé par mode. Les pistes et partitions chargées temporairement sont à recharger si la sélection change ; les pistes enregistrées en IndexedDB restent disponibles.
+- Note attendue, mesure, écart, barre de maintien et commandes en haut de l'espace de pratique. Les paroles d'origine ne changent pas. Le statut d'exercice reste facultatif ; la bibliothèque permet aussi de pratiquer une chanson normale.
+- Suppression du délai de 15 secondes en solfège. Une fenêtre glissante de 8 secondes, avec repère de la hauteur cible et de la tolérance, affiche le signal récent ; aucun recalage des timestamps audio. La capture se termine après réussite ou arrêt utilisateur (ou interruption audio/page). La note cible reste fixe même après 15 s ; le maintien continu et le relâchement vocal entre notes sont inchangés. La vue ne conserve que les frames des 8 dernières secondes ; la capture Pitchy solfège ne retient pas un historique complet en mémoire. Le watchdog détecte un contexte audio qui ne progresse plus. Pas de stockage de PCM supplémentaire.
+- L'ancien coach et le mode note par note gardent leur limite. Les séances solfège sans délai utilisent `solfege-hold-2`, les anciennes `solfege-hold-1` sont toujours validées et identifiées. La notion de premier essai n'est plus affichée pour les séances sans délai (une seule capture par note).
+- Version affichée, package et cache PWA synchronisés. Build inclus.
+
+Validation : 201 tests Node, dont 3 nouveaux (fenêtre au-delà de 15 s, historique borné sur 10 min synthétiques, maintien après 30 s de hauteur incorrecte), et typecheck TypeScript 5.8.3. Scénario Playwright mis à jour (onglet, conservation du chant, capture simulée >22 s, progression). Exécution navigateur bloquée par ERR_BLOCKED_BY_ADMINISTRATOR sur localhost ; rendu, microphone physique et mise à jour du cache non validés. Aucun lint dédié n'est configuré dans ce projet.
+
+Installation : fermer le serveur, sauvegarder, extraire dans le dossier existant. Conserver URL/port et données IndexedDB. Fermer tous les onglets Khorus, relancer `Launch-Khorus.cmd` puis Ctrl+F5 si nécessaire.

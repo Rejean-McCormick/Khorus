@@ -1,8 +1,9 @@
 """Optional real browser acceptance test, run after npm run build. No microphone required."""
 import os, subprocess, time, pathlib, json, tempfile
+from test_server import start_server, stop_server
 from playwright.sync_api import sync_playwright, expect
 root=pathlib.Path(__file__).resolve().parents[1]
-server=subprocess.Popen(['node','tools/serve.mjs'],cwd=root,env={**os.environ,'PORT':'4175'},stdout=subprocess.DEVNULL)
+server,url=start_server()
 try:
     time.sleep(.5)
     with sync_playwright() as p:
@@ -12,7 +13,7 @@ try:
         # Seed old-format profile before first boot; never recreate it on reload.
         context.add_init_script("if(!sessionStorage.getItem('seed')){sessionStorage.setItem('seed','1');localStorage.setItem('khorus.local.v1',JSON.stringify({songs:[],reports:[],profiles:['Profil historique']}));}")
         page=context.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('dialog',lambda d:d.accept())
-        page.goto('http://127.0.0.1:4175/');expect(page.locator('#storage-status')).to_contain_text('IndexedDB');expect(page.locator('#profile')).to_have_value('Profil historique');assert page.evaluate("localStorage.getItem('khorus.local.v1')===null");print('PASS migration réelle localStorage -> IndexedDB')
+        page.goto(url);expect(page.locator('#storage-status')).to_contain_text('IndexedDB');expect(page.locator('#profile')).to_have_value('Profil historique');assert page.evaluate("localStorage.getItem('khorus.local.v1')===null");print('PASS migration réelle localStorage -> IndexedDB')
         page.get_by_role('button',name='Bibliothèque',exact=True).click();expect(page.locator('#library-list .library-item')).to_have_count(6)
         page.locator('#library-search').fill('frere');expect(page.locator('#library-list .library-item')).to_have_count(1);page.locator('#library-list').get_by_role('button',name='Modifier',exact=True).click();expect(page.locator('#edit-title')).to_have_value('Frère Jacques')
         page.locator('#edit-title').fill('Frère Jacques test');page.locator('#edit-meta').click();page.locator('#edit-undo').click();expect(page.locator('#edit-title')).to_have_value('Frère Jacques');page.locator('#edit-redo').click();expect(page.locator('#edit-title')).to_have_value('Frère Jacques test');page.locator('#editor-rows input').first.fill('61');page.locator('#editor-rows').get_by_role('button',name='Appliquer',exact=True).first.click();page.locator('#edit-save').click();expect(page.locator('#stage-title')).to_have_text('Frère Jacques test');expect(page.locator('#start')).to_be_disabled();expect(page.locator('#message')).to_contain_text('Nouvelle révision enregistrée');print('PASS édition et révision')
@@ -26,4 +27,4 @@ try:
         assert result['conflict'] and 'A' in result['profiles'] and 'B' not in result['profiles'];print('PASS conflit de deux connexions IDB')
         assert not errors, errors;browser.close()
 finally:
-    server.terminate();server.wait(timeout=5)
+    stop_server(server)

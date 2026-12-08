@@ -9,3 +9,12 @@ private/
 khorus-replay*.json
 local-bench*.json
 smoke-*.png
+
+# Local diagnostics and optional downloaded runtime bundles
+__pycache__/
+swift-diagnostic-results.json
+public/vendor/ort/
+public/vendor/osmd/
+
+# Private local song packs
+/repertoires-local/

@@ -1,0 +1,1 @@
+Attempted tools/practice-browser-smoke.py: Chromium ERR_BLOCKED_BY_ADMINISTRATOR before page load; no browser assertions ran. Run on Windows.

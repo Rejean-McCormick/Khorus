@@ -50,3 +50,6 @@ Sources disponibles dans le snapshot `singcoach-references_Code_snapshot.zip` : 
 
 ## État de livraison 0.5.0
 [Note de version v0.5](23-RELEASE-v0.5.md) · [État](18-IMPLEMENTATION-STATUS.md) · [Backlog](20-REMAINING.md). Les fichiers 01–17 sont la conception cible et non un inventaire du code présent.
+
+## État de livraison 0.6.0
+[Note de version v0.6](24-RELEASE-v0.6.md) · [État](18-IMPLEMENTATION-STATUS.md) · [Backlog](20-REMAINING.md).

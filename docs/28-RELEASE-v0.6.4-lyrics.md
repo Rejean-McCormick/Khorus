@@ -1,0 +1,7 @@
+# v0.6.4+lyrics.1 — Paroles synchronisées
+
+Micro-overlay sur v0.6.4. Un panneau Paroles affiche jusqu'à huit occurrences du passage, avec la syllabe courante surlignée et les suivantes visibles. Le texte existant de `MusicNote.lyric` est affiché tel quel (DOM textContent, sans HTML). Une occurrence sans syllabe est affichée par un tiret ; un passage entièrement sans paroles indique comment les ajouter dans l'éditeur. Aucun texte n'est inféré ni ajouté aux références. Le pack Catholic v0.1.0 fourni contient 0 syllabe sur 106 notes ; il n'est pas modifié par cette mise à jour.
+
+Horloge : `playHighlighted` suit le départ réel Web Audio, y compris pause, boucle, vitesse et préécoute. Le chant synchronisé et le guide synthétique suivent `engine.elapsed()` ; les pistes natives suivent `mediaGuide.elapsed`, avec le décalage/tempo déjà configurés (pas d'alignement automatique des paroles au MP3). Le coach suit la note courante. Les silences, les notes sans texte, l'arrêt et la fin n'ont pas de syllabe active. La partition originale OSMD n'est pas modifiée. L'affichage ne change ni la référence, ni le scoring, ni les permissions, ni la persistance.
+
+Validation : `npm test`, `npm run typecheck`, puis `python -u tools/lyrics-browser-smoke.py` (fixture synthétique sans contenu privé). Les tests navigateur restent à confirmer sur Windows : Chromium refuse localhost dans l'environnement de préparation. Aucun nouveau résultat de validation acoustique réelle.

@@ -1,0 +1,11 @@
+# v0.6.4+lyrics.3 — Catalogue intégré francophone
+
+Overlay cumulatif pour 0.6.4, 0.6.4+lyrics.1 et 0.6.4+lyrics.2, construit sur le snapshot 0.6.4 et le précédent overlay R2. Les six références du catalogue ont des paroles françaises sur toutes leurs occurrences musicales (165 notes au total, dont les prolongements ↳). Les trois chansons traditionnelles françaises sont inchangées. Les trois mélodies étrangères gardent exactement leurs notes, durées, tempi, IDs et empreintes musicales :
+
+- Ode à la joie : nouveau texte français original pour Khorus sur l'extrait existant, non une traduction officielle.
+- Douce nuit : nouveau texte français original pour Khorus sur les 14 notes existantes, non les paroles de L. Barjon. Une indication de domaine public pour Barjon a été trouvée chez un éditeur, mais les dates 1901–1986 et l'édition 1952 relevées en catalogue ne permettent pas de s'y fier. Voir https://emmanuelmusic.net/produit/douce-nuit-mp3/ et https://catalogue.bnf.fr/ark:/12148/cb397231336.
+- Dans la neige — air de Jingle Bells : nouveau texte français original pour Khorus, non les paroles de Vive le vent (Francis Blanche, 1948). Le titre de la démo standard est changé pour éviter la confusion. Voir https://www2.banq.qc.ca/ressources_en_ligne/bibliographie_quebec/refonte_2020/vm3064099962132726800.html.
+
+Ces nouveaux textes sont des exercices chantés en français, non des versions intégrales ou des traductions officielles. Leur prosodie est à confirmer en chantant. Pas de changement de score ou de moteur audio. Les copies anciennes du catalogue sont enrichies en lecture lorsque leur identité musicale correspond exactement et que leur texte est absent ou correspond exactement au texte étranger de R2. Les autres textes personnels, titres personnalisés, révisions, extensions et imports restent intacts. Aucun effacement IndexedDB. Les extensions catholiques sans paroles ne sont pas modifiées. Le cache PWA porte une nouvelle version.
+
+Validation locale : 186 tests Node, typecheck, compilation Python du scénario navigateur. Chromium Windows et validation musicale humaine à effectuer. Ne pas réinstaller les dépendances optionnelles. Sauvegarder le dépôt avant extraction.

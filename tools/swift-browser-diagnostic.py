@@ -21,30 +21,9 @@ for filename in ('dist/vendor/ort/ort.wasm.min.mjs', 'dist/models/swift-f0.onnx'
     if not (ROOT / filename).is_file():
         raise SystemExit(f'Missing {filename}; run setup:swift and build first.')
 
-# Use a fresh ephemeral port. If the child fails to bind, abort rather than test another server.
-with socket.socket() as sock:
-    sock.bind(('127.0.0.1', 0))
-    port = sock.getsockname()[1]
-url = f'http://127.0.0.1:{port}/'
-server = subprocess.Popen(['node', 'tools/serve.mjs'], cwd=ROOT,
-                          env={**os.environ, 'PORT': str(port)})
+from test_server import start_server, stop_server
+server,url=start_server()
 try:
-    for attempt in range(100):
-        if server.poll() is not None:
-            raise RuntimeError(f'Server exited: {server.returncode}')
-        try:
-            with urlopen(url, timeout=.4) as response:
-                ready = response.status == 200
-            if ready:
-                time.sleep(.1)
-                if server.poll() is not None:
-                    raise RuntimeError('Server failed; refusing to test another process.')
-                break
-        except OSError:
-            pass
-        time.sleep(.1)
-    else:
-        raise RuntimeError('Server did not become ready')
     session = ort.InferenceSession(str(ROOT/'dist/models/swift-f0.onnx'),
                                    providers=['CPUExecutionProvider'])
     results = []
@@ -112,9 +91,4 @@ try:
     print('Native acceptance failures:', [(r['kind'],r['hz']) for r in results if not r['native_pass']])
     raise SystemExit(0 if all(r['parity_pass'] and r['web_pass'] and r['native_pass'] for r in results) else 1)
 finally:
-    if server.poll() is None:
-        server.terminate()
-        try:
-            server.wait(timeout=5)
-        except subprocess.TimeoutExpired:
-            server.kill(); server.wait()
+    stop_server(server)

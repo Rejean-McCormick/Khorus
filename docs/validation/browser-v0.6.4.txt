@@ -1,0 +1,1 @@
+Both Chromium scripts blocked before navigation by ERR_BLOCKED_BY_ADMINISTRATOR. No browser assertions executed.

@@ -1,6 +1,6 @@
-# Khorus — studio vocal local v0.5.0
+# Khorus — studio vocal local v0.6.0
 
-Prototype évolutif, avec build statique `dist/` inclus. Pas de compte ni de serveur distant. La notation accepte les octaves sans modifier la tonalité. La validation navigateur et l'analyse neuronale réelle restent à effectuer. Voir [état actuel](docs/18-IMPLEMENTATION-STATUS.md), [note de version](docs/23-RELEASE-v0.5.md) et [backlog restant](docs/20-REMAINING.md).
+Prototype évolutif, avec build statique `dist/` inclus. Pas de compte ni de serveur distant. La notation accepte les octaves sans modifier la tonalité. Les parcours v0.5 et la parité synthétique SwiftF0 ont été validés sur Windows ; les ajouts v0.6 et le chant humain restent à valider. Voir [état actuel](docs/18-IMPLEMENTATION-STATUS.md), [note de version](docs/24-RELEASE-v0.6.md) et [backlog restant](docs/20-REMAINING.md).
 
 ## Lancer sur Windows / PowerShell 7
 
@@ -71,3 +71,43 @@ node tools/replay.mjs chemin-vers-rapport-prive.json
 ```
 
 `matches: true` signifie que la notation est reproductible pour ces données figées, pas que la détection ou la segmentation est exacte. Le benchmark local optionnel (`python tools/voice-benchmark.py`) compare Pitchy et Praat sur des signaux connus. Installer `numpy` et `praat-parselmouth`, ainsi que FFmpeg pour tester ses propres MP3. Aucune voix n’est envoyée au réseau. Les résultats privés sont à garder dans `private/`.
+
+
+## Nouveautés 0.6
+- Karaoké expérimental : choisir une piste instrumentale locale, position de la première note dans le fichier, vitesse 100 %, confirmer écouteurs. Diagnostic seulement, exclu de l'historique ; repisse non vérifiée.
+- Rythme indépendant (±80 ms), correction déclarée manuelle uniquement. Réécoute micro volontaire et temporaire. Comparaison des écarts médians par note, sans stocker les courbes brutes.
+- OSMD optionnel : afficher un MusicXML original sans modifier la référence. Installer `opensheetmusicdisplay@2.1.3` localement, `npm run setup:osmd`, puis build. Si Swift est souhaité aussi, installer les deux packages dans la même commande (npm peut retirer les packages extraneous).
+- 149 tests Node passent. Ports de tests dynamiques. Voir la [note de version](docs/24-RELEASE-v0.6.md) pour les nouvelles commandes, résultats Windows fournis et limites. Le diagnostic Swift conserve le cas d'échec de couverture sinusoïde 220 Hz.
+
+## Mise à jour 0.6.1
+
+Le curseur de vitesse couvre 25–150 %. La préécoute est facultative et le compte à rebours est configurable. En karaoké, utiliser une piste instrumentale, la chanson originale ou la mélodie synthétisée pendant la capture. Avec la chanson originale ou la mélodie synthétisée, aucun score de justesse : la repisse n'est pas vérifiée. Le lecteur audio à vitesse variable conserve la hauteur via le navigateur mais n'est pas calibré avec le micro ; aucun score non plus dans ce cas. Le diagnostic instrumental à 100 % de la v0.6 reste non sauvegardé. Voir [note de version 0.6.1](docs/25-RELEASE-v0.6.1.md) et [installation overlay](UPDATE-v0.6.1.md). 156 tests Node réussis ; nouveau test navigateur fourni mais bloqué dans l'environnement de développement.
+
+## Hotfix 0.6.2
+See [UPDATE-v0.6.2.md](UPDATE-v0.6.2.md) for the independent replay panel, explicit incomplete PCM diagnostic, bounded test-server shutdown, and Windows validation steps.
+
+## 0.6.3 — Local backing and practice preferences
+See [release notes](docs/26-RELEASE-v0.6.3.md).
+
+## 0.6.3 + répertoires
+Voir [note de fusion](UPDATE-v0.6.3-repertoire.2.md). Importer un fichier .khoruspack dans Bibliothèque > Extensions de répertoire. Les préférences et pistes mémorisées restent disponibles.
+
+## Mise à jour 0.6.4
+Options d'écoute : boucle A–B bornée, vitesse progressive, pause/reprise, métronome, clic sur une note et pagination de la portée. Fichiers temporaires distincts pour instrumental et chanson originale. Ces options ne modifient pas la capture notée. Voir [note de version](docs/27-RELEASE-v0.6.4.md) et [installation](UPDATE-v0.6.4.md).
+
+## Correctif lyrics.4
+Rétablissement des titres d’origine du catalogue et identification explicite des textes français alternatifs. Voir [note de version](docs/31-RELEASE-v0.6.4-lyrics.4.md).
+
+## Correctif lyrics.5
+
+Suppression des paroles inventées R3/R4, sources françaises historiques pour Douce nuit et Ode à la joie, saisie locale des paroles du catalogue (sans modifier la référence musicale). Vive le vent conserve son titre et sa mélodie ; les paroles françaises protégées doivent être fournies localement. Voir [note de version](docs/32-RELEASE-v0.6.4-lyrics.5.md).
+
+### Exercices de chant / solfège — 0.6.4+solfege.3
+
+L'onglet **Solfège / Pratique** est distinct de l'onglet Entraînement. Les six exercices intégrés sont disponibles dans son sélecteur, et toute mélodie approuvée peut être pratiquée. Dans la bibliothèque, « Ouvrir » dirige un exercice vers Solfège ; « Pratiquer en solfège » ouvre une chanson dans cet espace. Les paroles d'origine ne sont pas modifiées. Les sélections de chanson et passage sont retenues séparément pendant la navigation ; le mode chant est restauré en revenant au studio. Les fichiers de référence/accompagnement non mémorisés doivent être rechargés si le changement d'espace change la chanson.
+
+Choisis une durée de maintien de 0,3 à 2 s (1 s par défaut) et la tolérance de justesse. Le compteur ne cumule pas les morceaux séparés par un silence, un écart ou une interruption. La prochaine note arrive automatiquement après réussite. Une hauteur différente peut être enchaînée sans silence obligatoire ; pour une note répétée (ou équivalente avec octaves libres), relâche brièvement la voix lorsque le logiciel te le demande. Sans limite de 15 s : le micro reste actif et le graphique glisse dans une fenêtre de 8 s ; le bouton Arrêter reste disponible. Les données de maintien et l'historique du chant restent distincts. Voir [note de version](docs/35-RELEASE-v0.6.4-solfege.3.md).
+
+### Étendue vocale (0.6.4+range.1)
+
+Dans l'onglet **Étendue vocale**, commence une mesure libre et explore progressivement du grave à l'aigu sans forcer. Les notes courtes sont reconnues sans maintien pédagogique, avec un filtre de trois analyses successives pour écarter les détections isolées. La courbe défile sans limite de temps. Les extrêmes, l'étendue en demi-tons et les notes observées par octave restent visibles. Les repères basse/baryton/ténor/alto/mezzo/soprano sont indicatifs : ils ne déterminent pas la tessiture confortable ou le type de voix. La mesure peut être enregistrée explicitement pour le profil actif, avec les données locales habituelles ; aucun audio brut conservé. Voir `docs/36-RELEASE-v0.6.4-range.1.md` pour le contrat et les limites.
